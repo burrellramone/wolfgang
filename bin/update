@@ -1,0 +1,46 @@
+#!/bin/bash
+# Exit  immediately  if  a  pipeline  (which may consist of a single simple command), 
+# a list, or a compound command exits with a non-zero status.
+set -e
+
+if [ "$(whoami)" = "root" ]; then
+        echo "Script must NOT be run as root user"
+        exit -1
+fi
+
+base_dir=$(realpath ../)
+
+TASK_SEPARATOR="\n================================================\n"
+
+cd $base_dir
+
+# Check if git repo exists
+if ! [[ -d ".git/" ]]; then
+        echo "Directory is not a git repository"
+        exit 1
+fi
+
+
+branch=$(git branch --show-current)
+
+if [[ -z "$branch" ]]; then
+        echo "Could not determine current branch"
+        exit 1
+fi
+
+# Check if we are on master branch
+
+# Pull branch
+git pull origin $branch
+
+echo -e "$TASK_SEPARATOR"
+
+if [[ "$branch" = "master" || "$branch" = "main" ]]; then
+        COMPOSER=$base_dir/composer.json composer install --no-dev
+else
+        COMPOSER=$base_dir/composer.json composer install
+fi
+
+echo -e "$TASK_SEPARATOR"
+
+echo "Done updating"

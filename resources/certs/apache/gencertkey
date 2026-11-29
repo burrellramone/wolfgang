@@ -1,0 +1,34 @@
+#!/bin/bash
+if [ "$(whoami)" != "root" ]; then
+    echo "Script must be run as root user"
+    exit -1
+fi
+
+set -e
+
+cn='wolfgang.ramoneburrell.dev'
+
+if ! [[ -z "$1" ]]; then
+    cn=$1
+fi
+
+openssl req -new -nodes -out $cn.csr -newkey rsa:4096 -keyout $cn.key -subj "/CN=$cn/C=CA/ST=Ontario/L=Toronto/O=RamoneBurrell"
+openssl x509 -req \
+	-in $cn.csr \
+	-CA ../ca/RamoneBurrell_Root_CA.pem \
+	-CAkey ../ca/ca.key \
+	-CAcreateserial \
+	-extfile <(printf "subjectAltName=DNS:$cn") \
+	-out $cn.pem \
+	-days 730 \
+	-sha256
+
+#cat CA onto certificate
+cat ../ca/RamoneBurrell_Root_CA.pem >> $cn.pem 
+
+chmod 444 $cn.pem
+chmod 400 $cn.key
+cp $cn.key /etc/ssl/private/$cn.key
+cp $cn.pem /etc/ssl/certs/$cn.pem
+
+update-ca-certificates --fresh --verbose

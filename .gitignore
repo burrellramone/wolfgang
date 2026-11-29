@@ -5,3 +5,6 @@ doc/v/
 .vscode/
 src/tests/*.cache
 composer.phar
+**/*.srl
+**/*.csr
+**/resources/certs/ca/**

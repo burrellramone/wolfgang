@@ -8,7 +8,9 @@
         <echo message="Full Build wo Documentation Complete"/>
     </target>
 	
-	<property name="app_version" value="1.0.0"/>
+	<!-- Optional: set a fallback default value -->
+	<property name="build_version" value="1.0.7"/>
+
 	<property name="php" value="/usr/bin/php"/>
 	<property name="phplint" value="${basedir}/vendor/bin/phplint"/>
 	<property name="phpstan" value="${basedir}/vendor/bin/phpstan"/>
@@ -16,7 +18,7 @@
 	<property name="phpunit" value="${basedir}/vendor/bin/phpunit"/>
 	<property name="phploc" value="${basedir}/vendor/bin/phploc"/>
 	<property name="phpab" value="${basedir}/vendor/bin/phpab"/>
-	<property name="phpdoc" value="/usr/bin/phpdoc"/>
+	<property name="phpdoc" value="/usr/bin/phpDocumentor.phar"/>
 	
 	<target name="composer" description="Install composer packages including require-dev.">
         <exec executable="php" failonerror="true" resultproperty="result.composer">
@@ -63,13 +65,14 @@
 
 	<target name="clean" unless="clean.done" depends="phploc" description="Cleanup build artifacts.">
         <delete dir="${basedir}/build/"/>
-		<delete dir="${basedir}/doc/v/${app_version}"/>
+		<delete dir="${basedir}/doc/v/${build_version}"/>
         <property name="clean.done" value="true"/>
     </target>
 
 	<target name="prepare" unless="prepare.done" depends="clean" description="Prepare to create build artifacts.">
 	    <mkdir dir="${basedir}/build"/>
-		<mkdir dir="${basedir}/doc/v/${app_version}"/>
+		<mkdir dir="${basedir}/doc/v/${build_version}"/>
+		<mkdir dir="${basedir}/doc/v/${build_version}/phpdoc"/>
         <property name="prepare.done" value="true"/>
     </target>
 	
@@ -83,14 +86,36 @@
         <property name="phpab.done" value="true"/>
     </target>
 
-	<target name="phpdoc" if="app_version" unless="phpdoc.done" depends="phpab" description="Generate documentation for Wolfgang">
-		<exec executable="${phpdoc}" failonerror='true' resultproperty="result.phpdoc" taskname="phpdoc">
-			<arg value="--target=${basedir}/doc/v/${app_version}/"/>
+	<target name="phpdoc" if="build_version" unless="phpdoc.done" depends="phpab" description="Generate documentation for Wolfgang">
+		<exec executable="wget" failonerror="true" resultproperty="result.phpdoc" taskname="phpdoc-wget">
+			<arg value="-O"/>
+			<arg value="${basedir}/doc/v/${build_version}/wolfgang.zip"/>
+			<arg value="https://github.com/burrellramone/wolfgang/archive/refs/tags/v${build_version}.zip"/>
+		</exec>
+		<exec executable="unzip" failonerror="true" resultproperty="result.phpdoc" taskname="phpdoc-unzip">
+			<arg value="${basedir}/doc/v/${build_version}/wolfgang.zip"/>
+			<arg value="-d"/>
+			<arg value="${basedir}/doc/v/${build_version}"/>
+		</exec>
+		<exec executable="mv" failonerror='true' resultproperty="result.phpdoc" taskname="phpdoc-mkdir">
+			<arg value="${basedir}/doc/v/${build_version}/wolfgang-${build_version}"/>
+			<arg value="${basedir}/doc/v/${build_version}/wolfgang"/>
+		</exec>
+
+		<delete file="${basedir}/doc/v/${build_version}/wolfgang.zip"/>
+
+		<exec executable="${php}" failonerror="true" resultproperty="result.phpdoc" taskname="phpdoc">
+			<arg value="-d"/>
+			<arg value="phar.readonly=1"/>
+			<arg value="/usr/bin/phpDocumentor.phar"/>
+			<arg value="--target=${basedir}/doc/v/${build_version}/phpdoc/"/>
 			<arg value="--cache-folder=${basedir}/.cache/"/>
 			<arg value="--sourcecode"/>
 			<arg value="--verbose"/>
-			<arg value="--directory=${basedir}/src/main/php/com/wolfgang/"/>
+			<arg value="--directory=${basedir}/doc/v/${build_version}/wolfgang/src/main/php/com/wolfgang/"/>
 		</exec>
+
+		<delete dir="${basedir}/doc/v/${build_version}/wolfgang"/>
 	</target>
 	
 </project>
