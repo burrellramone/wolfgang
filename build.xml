@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project name="Wolfgang" default="full-build">
-	<target name="full-build" depends="composer,phplint,phpstan,phpunit,phploc,clean,prepare,phpab" description="Perform static analysis, run tests, and generate project documentation.">
+	<target name="full-build" depends="composer,phplint,phpstan,phpunit,clean,prepare,phpab" description="Perform static analysis, run tests, and generate project documentation.">
         <echo message="Full Build Complete"/>
     </target>
 
-	<target name="full-build-nodoc" depends="composer,phplint,phpstan,phpunit,phploc,clean,prepare,phpab" description="Like full-build but without generating documentation">
+	<target name="full-build-nodoc" depends="composer,phplint,phpstan,phpunit,clean,prepare,phpab" description="Like full-build but without generating documentation">
         <echo message="Full Build wo Documentation Complete"/>
     </target>
 	
@@ -16,7 +16,6 @@
 	<property name="phpstan" value="${basedir}/vendor/bin/phpstan"/>
 	<property name="phpcs" value="${basedir}/vendor/bin/phpcs"/>
 	<property name="phpunit" value="${basedir}/vendor/bin/phpunit"/>
-	<property name="phploc" value="${basedir}/vendor/bin/phploc"/>
 	<property name="phpab" value="${basedir}/vendor/bin/phpab"/>
 	<property name="phpdoc" value="/usr/bin/phpDocumentor.phar"/>
 	
@@ -51,19 +50,11 @@
 	 <target name="phpunit" unless="phpunit.done" depends="phplint" description="Run unit tests with PHPUnit">
     	<exec executable="${phpunit}" failonerror="true" resultproperty="result.phpunit" taskname="phpunit">
             <arg value="--configuration=${basedir}/src/tests/phpunit.xml"/>
-    		<arg value="--verbose"/>
         </exec>
         <property name="phpunit.done" value="true"/>
     </target>
-	
-	<target name="phploc" unless="phploc.done" depends="phpunit" description="Measures the size of this project">
-		<exec executable="${phploc}" failonerror='true' resultproperty="result.phploc" taskname="phploc">
-			<arg path="${basedir}/src/main/php/com/wolfgang/"/>
-    	</exec>
-    	<property name="phploc.done" value="true"/>
-	</target>
 
-	<target name="clean" unless="clean.done" depends="phploc" description="Cleanup build artifacts.">
+	<target name="clean" unless="clean.done" depends="phpunit" description="Cleanup build artifacts.">
         <delete dir="${basedir}/build/"/>
 		<delete dir="${basedir}/doc/v/${build_version}"/>
         <property name="clean.done" value="true"/>
