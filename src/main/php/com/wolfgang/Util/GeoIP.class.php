@@ -2,7 +2,12 @@
 
 namespace Wolfgang\Util;
 
-use Wolfgang\Exceptions\Exception;
+use Exception;
+
+//
+use GeoIp2\Database\Reader;
+use GeoIp2\Model\City;
+use GeoIp2\Model\Country;
 
 /**
  *
@@ -10,46 +15,89 @@ use Wolfgang\Exceptions\Exception;
  * @since Version 1.0.0
  */
 final class GeoIP extends Component {
+	private static string $city_db = '/usr/local/share/GeoIP/GeoLite2-City.mmdb';
+	private static string $country_db = '/usr/local/share/GeoIP/GeoLite2-Country.mmdb';
+
+	private static Reader $city_reader;
+	private static Reader $country_reader;
 	
-	public function __construct ( ) {
-		parent::__construct();
-	}
-	
-	/*
-	 * geoip_asnum_by_name — Get the Autonomous System Numbers (ASN) geoip_continent_code_by_name —
-	 * Get the two letter continent code geoip_country_code_by_name — Get the two letter country
-	 * code geoip_country_code3_by_name — Get the three letter country code
+	/**
+	 * Gets the country name by a provided IP address
+	 * 
+	 * @param string $ip_address
+	 * @return string|null
 	 */
-	public static function getCountryName ( $hostname ) {
-		self::validateHostname( $hostname );
+	public static function getCountryName(string $ip_address): ?string {
+		self::validateIpAddress($ip_address);
 		
-		return geoip_country_name_by_name( $hostname );
-	}
-	
-	/*
-	 * geoip_database_info — Get GeoIP Database information geoip_db_avail — Determine if GeoIP
-	 * Database is available geoip_db_filename — Returns the filename of the corresponding GeoIP
-	 * Database geoip_db_get_all_info — Returns detailed information about all GeoIP database types
-	 * geoip_domain_by_name — Get the second level domain name geoip_id_by_name — Get the Internet
-	 * connection type geoip_isp_by_name — Get the Internet Service Provider (ISP) name
-	 * geoip_netspeedcell_by_name — Get the Internet connection speed geoip_org_by_name — Get the
-	 * organization name
-	 */
-	public static function getRecordByName ( $hostname ) {
-		self::validateHostname( $hostname );
+		if (empty(self::$country_reader)) {
+			self::$country_reader = new Reader(self::$country_db);
+		}
 		
-		return geoip_record_by_name( $hostname );
+		try {
+			$record = self::$country_reader->country($ip_address);
+			return $record ? $record->country->name : null;
+
+		} catch (Exception $e) {
+			echo $e->getMessage() . PHP_EOL;
+			echo $e->getTraceAsString();
+			return null;
+		}
+	}
+
+	/**
+	 * Gets a country record by a provided IP address
+	 * 
+	 * @param string $ip_address
+	 * @return ?Country
+	 */
+	public static function getCountryRecord(string $ip_address): ?Country {
+		self::validateIpAddress($ip_address);
+
+		if (empty(self::$country_reader)) {
+			self::$country_reader = new Reader(self::$country_db);
+		}
+		
+		try {
+			return self::$country_reader->country($ip_address);
+		} catch (Exception $e) {
+			echo $e->getMessage() . PHP_EOL;
+			echo $e->getTraceAsString();
+			return null;
+		}
 	}
 	
-	/*
-	 * geoip_region_by_name — Get the country code and region geoip_region_name_by_code — Returns
-	 * the region name for some country and region code combo geoip_setup_custom_directory — Set a
-	 * custom directory for the GeoIP database. geoip_time_zone_by_country_and_region — Returns the
-	 * time zone for some country and region code combo
+	/**
+	 * Gets a city record by a provided IP address
+	 * 
+	 * @param string $ip_address
+	 * @return ?City
 	 */
-	private static function validateHostname ( string $hostname ) {
-		if ( preg_match( "/^(192\.168|127\.)/", $hostname ) ) {
-			throw new Exception( "Invalid ip address '{$hostname}'" );
+	public static function getCityRecord(string $ip_address): ?City {
+		self::validateIpAddress($ip_address);
+
+		if (empty(self::$city_reader)) {
+			self::$city_reader = new Reader(self::$city_db);
+		}
+		
+		try {
+			return self::$city_reader->city($ip_address);
+		} catch (Exception $e) {
+			echo $e->getMessage() . PHP_EOL;
+			echo $e->getTraceAsString();
+			return null;
+		}
+	}
+	
+	/**
+	 * 
+	 * @param string $ip_address
+	 * @throws Exception
+	 * @return void
+	 */
+	private static function validateIpAddress (string $ip_address) {
+		if (preg_match( "/^(192\.168|127\.)/", $ip_address)) {
+			throw new Exception( "Invalid IP address '{$ip_address}'" );
 		}
 	}
 }
