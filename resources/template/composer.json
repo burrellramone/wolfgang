@@ -3,8 +3,10 @@
 	"version" : "0.0.1",
 	"authors" : [],
 	"require" : {
+		"burrellramone/wolfgang": "^__WOLFGANG_VERSION__"
 	},
 	"require-dev" : {
+		"squizlabs/php_codesniffer": "^4.0.0"
 	},
 	"autoload" : {
 		"files" : [
