@@ -34,7 +34,8 @@
 		"overtrue/phplint" : "9.0.6",
 		"php-amqplib/php-amqplib" : "^2.7.2",
 		"phpstan/phpstan" : "^1.10.41",
-		"lox/xhprof" : "dev-master"
+		"lox/xhprof" : "dev-master",
+		"squizlabs/php_codesniffer": "^4.0"
 	},
 	"repositories" : [{
 			"type" : "vcs",
