@@ -569,7 +569,7 @@ abstract class Model extends Component implements IModel, IMarshallable {
 	}
 
 	/**
-	 * Does a hard deleted on the database record this instance represents
+	 * Does a hard delete on the database record this instance represents
 	 *
 	 * @return Model A reference to this instance
 	 */
