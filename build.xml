@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project name="Wolfgang" default="full-build">
+<!-- built-in if:blank and unless:blank attributes -->
+<project name="Wolfgang" default="full-build" xmlns:if="ant:if" xmlns:unless="ant:unless">
 	<target name="full-build" depends="composer,phplint,phpstan,phpunit,clean,prepare,phpab" description="Perform static analysis, run tests, and generate project documentation.">
         <echo message="Full Build Complete"/>
     </target>
@@ -8,8 +9,9 @@
         <echo message="Full Build wo Documentation Complete"/>
     </target>
 	
-	<!-- Optional: set a fallback default value -->
-	<property name="build_version" value="1.0.7"/>
+	<!-- Loads the content of VERSION into the 'build_version' property -->
+	<loadfile property="current_version" srcFile="VERSION" encoding="UTF8" failonerror="true"/>
+	<echo message="Wolfgang current version: ${current_version}"/>
 
 	<property name="php" value="/usr/bin/php"/>
 	<property name="phplint" value="${basedir}/vendor/bin/phplint"/>
@@ -18,7 +20,24 @@
 	<property name="phpunit" value="${basedir}/vendor/bin/phpunit"/>
 	<property name="phpab" value="${basedir}/vendor/bin/phpab"/>
 	<property name="phpdoc" value="/usr/bin/phpDocumentor.phar"/>
-	
+
+	<target name="build-version-check">
+		<condition property="build_version_empty" else="false">
+			<not>
+				<and>
+					<isset property="build_version"/>
+					<length string="${build_version}" trim="true" when="greater" length="0"/>
+				</and>
+			</not>
+		</condition>
+		<echo message="Build version empty: ${build_version_empty}"/>
+	</target>
+
+	<target name="assign-build-version" depends="build-version-check" if="build_version_empty">
+		<property name="build_version" value="${current_version}"/>
+		<echo message="Assigned build version: ${build_version}"/>
+	</target>
+
 	<target name="composer" description="Install composer packages including require-dev.">
         <exec executable="php" failonerror="true" resultproperty="result.composer">
 	    <arg value="/usr/bin/composer"/>
@@ -60,14 +79,14 @@
         <property name="clean.done" value="true"/>
     </target>
 
-	<target name="prepare" unless="prepare.done" depends="clean" description="Prepare to create build artifacts.">
+	<target name="prepare" unless="prepare.done" depends="assign-build-version,clean" description="Prepare to create build artifacts.">
 	    <mkdir dir="${basedir}/build"/>
 		<mkdir dir="${basedir}/doc/v/${build_version}"/>
 		<mkdir dir="${basedir}/doc/v/${build_version}/phpdoc"/>
         <property name="prepare.done" value="true"/>
     </target>
 	
-	<target name="phpab" unless="phpab.done" depends="prepare" description="Generate phar archive for project">
+	<target name="phpab" unless="phpab.done" depends="prepare" description="Generate PHAR archive for project">
     	<exec executable="${phpab}" failonerror='true' resultproperty="result.phpab" taskname="phpab">
         	<arg value="--phar"/>
 			<arg value="--output"/>
@@ -77,17 +96,21 @@
         <property name="phpab.done" value="true"/>
     </target>
 
-	<target name="phpdoc" if="build_version" unless="phpdoc.done" depends="phpab" description="Generate documentation for Wolfgang">
+	<target name="phpdoc" depends="assign-build-version,prepare" description="Generate documentation for Wolfgang">
+		<echo message="Getting tag for version: ${build_version}"/>
+
 		<exec executable="wget" failonerror="true" resultproperty="result.phpdoc" taskname="phpdoc-wget">
 			<arg value="-O"/>
 			<arg value="${basedir}/doc/v/${build_version}/wolfgang.zip"/>
 			<arg value="https://github.com/burrellramone/wolfgang/archive/refs/tags/v${build_version}.zip"/>
 		</exec>
+
 		<exec executable="unzip" failonerror="true" resultproperty="result.phpdoc" taskname="phpdoc-unzip">
 			<arg value="${basedir}/doc/v/${build_version}/wolfgang.zip"/>
 			<arg value="-d"/>
 			<arg value="${basedir}/doc/v/${build_version}"/>
 		</exec>
+		
 		<exec executable="mv" failonerror='true' resultproperty="result.phpdoc" taskname="phpdoc-mkdir">
 			<arg value="${basedir}/doc/v/${build_version}/wolfgang-${build_version}"/>
 			<arg value="${basedir}/doc/v/${build_version}/wolfgang"/>
