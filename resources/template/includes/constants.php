@@ -1,4 +1,5 @@
 <?php
+
 /**
  * The root of the application on the server on which it runs
  *
@@ -132,12 +133,12 @@ define('CONFIGURATION_DIRECTORY', DOCUMENT_ROOT . 'config/');
 define('SITES_FILE_PATH', DOCUMENT_ROOT . 'sites.php');
 
 
-if(!defined('APPLICATION_ENVIRONMENT')) {
-	/**
-	 *
-	 * @var string
-	 */
-	define('APPLICATION_ENVIRONMENT', getenv('APPLICATION_ENV'));
+if (!defined('APPLICATION_ENVIRONMENT')) {
+    /**
+     *
+     * @var string
+     */
+    define('APPLICATION_ENVIRONMENT', getenv('APPLICATION_ENV'));
 }
 
 
@@ -164,3 +165,10 @@ define('DATE_TIME_FORMAT', 'Y-m-d H:i:s');
  * @var string
  */
 define('DB_LOCK_FILE', DOCUMENT_ROOT . '/db.lock');
+
+const WOLFGANG_CLI_SHORT_OPTS = "A:c:a:";
+const WOLFGANG_CLI_LONG_OPTS = [
+        "application:",
+        "controller:",
+        "action:",
+];
