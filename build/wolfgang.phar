@@ -13,6 +13,7 @@ spl_autoload_register(
                 'wolfgang\\application\\component' => '/com/wolfgang/Application/Component.class.php',
                 'wolfgang\\application\\context' => '/com/wolfgang/Application/Context.class.php',
                 'wolfgang\\application\\site' => '/com/wolfgang/Application/Site.class.php',
+                'wolfgang\\attribute\\http\\requestmethod' => '/com/wolfgang/Attribute/HTTP/RequestMethod.php',
                 'wolfgang\\auth\\apicontroller' => '/com/wolfgang/Auth/ApiController.class.php',
                 'wolfgang\\auth\\clicontroller' => '/com/wolfgang/Auth/CliController.class.php',
                 'wolfgang\\auth\\controller' => '/com/wolfgang/Auth/Controller.class.php',
@@ -445,11 +446,11 @@ spl_autoload_register(
 );
 Phar::mapPhar('wolfgang.phar');
 __HALT_COMPILER(); ?>
-Â  ≠         wolfgang.phar    '   com/wolfgang/Traits/TLabelled.class.php’      ’  "øéÆ¥      :   com/wolfgang/Traits/Model/TModelListMarshallable.trait.php†      †  îÑ †¥      .   com/wolfgang/Traits/Model/TEncrypted.trait.php≈      ≈  dó¥      )   com/wolfgang/Traits/TMarshaller.trait.php0      0  çË¥      )   com/wolfgang/Traits/TExtensible.class.php.
+.Ä  Æ         wolfgang.phar    '   com/wolfgang/Traits/TLabelled.class.php’      ’  "øéÆ¥      :   com/wolfgang/Traits/Model/TModelListMarshallable.trait.php†      †  îÑ †¥      .   com/wolfgang/Traits/Model/TEncrypted.trait.php≈      ≈  dó¥      )   com/wolfgang/Traits/TMarshaller.trait.php0      0  çË¥      )   com/wolfgang/Traits/TExtensible.class.php.
       .
-  ÃHU¥      )   com/wolfgang/Traits/TSkinDomain.trait.php¶       ¶   MnÊç¥      -   com/wolfgang/Traits/TSessionHandler.class.php-      -  lx0¥      7   com/wolfgang/Traits/TCliModelListMarshallable.trait.php        †Ç \¥      .   com/wolfgang/Traits/Message/TRequest.class.phpf      f  ëÏ⁄#¥      .   com/wolfgang/Traits/Message/TMessage.class.php«      «  pqÖ…¥      3   com/wolfgang/Traits/Message/SMTP/TMessage.class.phpÚ      Ú  J]πå¥      /   com/wolfgang/Traits/Message/TResponse.trait.php¶       ¶   ˜‰y¥      +   com/wolfgang/Traits/TMarshallable.trait.phpf      f  bŸg¥      (   com/wolfgang/Traits/TSingleton.class.phpΩ      Ω  fÁ,¥      $   com/wolfgang/Traits/TProxy.class.phpU      U  ‡7`•¥      #   com/wolfgang/Traits/TSkin.trait.php          î‘à¥      .   com/wolfgang/Serialization/Component.class.phpﬁ       ﬁ   |Ω√‰¥      /   com/wolfgang/Serialization/Serializer.class.php‚      ‚  ˘¨©¥      1   com/wolfgang/Session/FileSessionHandler.class.php        pÁú¥      (   com/wolfgang/Session/Component.class.phpÿ       ÿ   u7Ç¥      &   com/wolfgang/Session/Manager.class.php        vd¥      0   com/wolfgang/Session/CliSessionHandler.class.phpQ      Q  ;‹ø@¥      5   com/wolfgang/Session/DatabaseSessionHandler.class.phpW      W  aõ‚÷¥      &   com/wolfgang/Session/Session.class.phpÑ      Ñ  ‚™ÿΩ¥      3   com/wolfgang/Session/CookieSessionHandler.class.phpD      D  z¥Ø«¥      2   com/wolfgang/Session/CacheSessionHandler.class.phpS      S  (.¥      (   com/wolfgang/Adapter/Component.class.php        ñ›d°Ì      &   com/wolfgang/Adapter/Manager.class.php        ]∂vÌ      &   com/wolfgang/Adapter/Adapter.class.php®       ®   ‘ÛΩ Ì      0   com/wolfgang/Extension/Model/Extension.class.phpÍ       Í   ´5¥      *   com/wolfgang/Extension/Extension.class.php∫      ∫  åà¥      *   com/wolfgang/Event/EventListener.class.php¢      ¢  „ÌP$¥      "   com/wolfgang/Event/Event.class.phpŒ      Œ  ﬂT˘1¥      &   com/wolfgang/Event/Component.class.php÷       ÷   S≤x&¥      $   com/wolfgang/Event/Manager.class.phpQ      Q  ®kP√¥      0   com/wolfgang/Controller/SiteController.class.php`      `  Q÷øJ¥      %   com/wolfgang/Controller/Cli.class.php(      (  à‰V¥      ,   com/wolfgang/Controller/Controller.class.php'      '  -$=¥      /   com/wolfgang/Controller/ApiController.class.php|      |  j&‚¥      ,   com/wolfgang/ORM/TableRelationship.class.php        5%—È¥      2   com/wolfgang/ORM/EntityRelationshipGraph.class.php‰      ‰  ‘¥î?¥      $   com/wolfgang/ORM/Component.class.php‘       ‘   5'∂`¥      5   com/wolfgang/ORM/ForeignKeyRelationshipTree.class.php}      }  ‚Xÿw¥      9   com/wolfgang/ORM/ReferencedKeyFieldRelationship.class.php        ùú9¥      (   com/wolfgang/ORM/SchemaManager.class.phpò      ò  WÅ 	¥      6   com/wolfgang/ORM/ForeignKeyFieldRelationship.class.phpæ       æ   ÷ná¥      '   com/wolfgang/ORM/TableManager.class.phpn      n  „µO#¥          com/wolfgang/ORM/Table.class.phpˆ3      ˆ3  …ue£¥      !   com/wolfgang/ORM/Column.class.php/      /  Ì+◊¥      1   com/wolfgang/ORM/EntityRelationshipNode.class.phpØ      Ø  3y·®¥      !   com/wolfgang/ORM/Schema.class.phpî>      î>  •'ÍZ¥      '   com/wolfgang/ORM/MySQLi/Table.class.php›       ›   ª”¢(¥      (   com/wolfgang/ORM/MySQLi/Column.class.php>      >  À™®Û¥      3   com/wolfgang/Model/FlightAwareApiCallList.class.php≥       ≥   óN3Û¥      *   com/wolfgang/Model/RecordHistory.class.phpI	      I	  }QH¯¥      &   com/wolfgang/Model/Component.class.php÷       ÷   M‡Ó1¥      .   com/wolfgang/Model/RecordHistoryList.class.php÷       ÷   ’ïé¥      $   com/wolfgang/Model/Manager.class.php        “b;Å¥      /   com/wolfgang/Model/FlightAwareApiCall.class.php´       ´   √XÆ¥      &   com/wolfgang/Model/ModelList.class.php"9      "9  ®°«)¥      "   com/wolfgang/Model/Model.class.php¨A      ¨A  πD≥2¥      %   com/wolfgang/I18N/Component.class.php’       ’   ?\"‰¥          com/wolfgang/I18N/I18N.class.php!      !  ◊÷k¥      ,   com/wolfgang/SocialMedia/Component.class.php›       ›   1‘™¥      *   com/wolfgang/SocialMedia/Twitter.class.php        é˝≤ÿ¥      +   com/wolfgang/SocialMedia/Facebook.class.php        Ÿ]öî¥         com/wolfgang/Google/Push.php¥]      ¥]  [Ÿ8¥         com/wolfgang/SQL/Join.class.phpv      v  ~åDN¥      +   com/wolfgang/SQL/StatementManager.class.php{      {  ˙EMx¥      4   com/wolfgang/SQL/Statement/Utility/Explain.class.php£      £  ˇ ”i¥      6   com/wolfgang/SQL/Statement/Utility/Statement.class.phpv      v  HM·¥      8   com/wolfgang/SQL/Statement/DML/InsertStatement.class.php        ƒÜæ†¥      8   com/wolfgang/SQL/Statement/DML/SelectStatement.class.phpﬁ-      ﬁ-  µ„ùº¥      8   com/wolfgang/SQL/Statement/DML/DeleteStatement.class.phpæ      æ  I‹Ë¥      8   com/wolfgang/SQL/Statement/DML/UpdateStatement.class.php        ^Ì÷Í¥      2   com/wolfgang/SQL/Statement/DML/Statement.class.php“	      “	  ⁄ªwË¥      .   com/wolfgang/SQL/Statement/Statement.class.php¸      ¸  4rb{¥      -   com/wolfgang/SQL/Clause/LimitClause.class.phpk      k  ò¸∂=¥      /   com/wolfgang/SQL/Clause/OrderByClause.class.phpy      y  ÔLàg¥      .   com/wolfgang/SQL/Clause/HavingClause.class.php5      5  ≠ôrâ¥      .   com/wolfgang/SQL/Clause/SelectClause.class.php<      <  ÁR¶X¥      .   com/wolfgang/SQL/Clause/DeleteClause.class.php{      {  +ï}¥      /   com/wolfgang/SQL/Clause/GroupByClause.class.php˛      ˛  Z`	’¥      ,   com/wolfgang/SQL/Clause/FromClause.class.phpp;      p;   „®¥      <   com/wolfgang/SQL/Clause/OnDuplicateKeyUpdateClause.class.phpk      k   ‘Ü{¥      .   com/wolfgang/SQL/Clause/UpdateClause.class.phpú      ú  9r∞P¥      -   com/wolfgang/SQL/Clause/WhereClause.class.php        Ë÷B¥      .   com/wolfgang/SQL/Clause/InsertClause.class.php3      3  ≈π¥      (   com/wolfgang/SQL/Clause/Clause.class.phpy      y  @Æ;x¥      8   com/wolfgang/SQL/Expression/FunctionExpression.class.php~      ~  XP¥      8   com/wolfgang/SQL/Expression/DateTimeExpression.class.phpû      û  Ñ{1l¥      /   com/wolfgang/SQL/Expression/Component.class.php·       ·   îï≥¥      @   com/wolfgang/SQL/Expression/ConditionalExpressionGroup.class.php%"      %"  â@¥      9   com/wolfgang/SQL/Expression/CharacterExpression.class.php
+  ÃHU¥      )   com/wolfgang/Traits/TSkinDomain.trait.php¶       ¶   MnÊç¥      -   com/wolfgang/Traits/TSessionHandler.class.php-      -  lx0¥      7   com/wolfgang/Traits/TCliModelListMarshallable.trait.php        †Ç \¥      .   com/wolfgang/Traits/Message/TRequest.class.phpf      f  ëÏ⁄#¥      .   com/wolfgang/Traits/Message/TMessage.class.php«      «  pqÖ…¥      3   com/wolfgang/Traits/Message/SMTP/TMessage.class.phpÚ      Ú  J]πå¥      /   com/wolfgang/Traits/Message/TResponse.trait.php¶       ¶   ˜‰y¥      +   com/wolfgang/Traits/TMarshallable.trait.phpf      f  bŸg¥      (   com/wolfgang/Traits/TSingleton.class.phpΩ      Ω  fÁ,¥      $   com/wolfgang/Traits/TProxy.class.phpU      U  ‡7`•¥      #   com/wolfgang/Traits/TSkin.trait.php          î‘à¥      .   com/wolfgang/Serialization/Component.class.phpﬁ       ﬁ   |Ω√‰¥      /   com/wolfgang/Serialization/Serializer.class.php‚      ‚  ˘¨©¥      1   com/wolfgang/Session/FileSessionHandler.class.php        pÁú¥      (   com/wolfgang/Session/Component.class.phpÿ       ÿ   u7Ç¥      &   com/wolfgang/Session/Manager.class.php        vd¥      0   com/wolfgang/Session/CliSessionHandler.class.phpQ      Q  ;‹ø@¥      5   com/wolfgang/Session/DatabaseSessionHandler.class.phpW      W  aõ‚÷¥      &   com/wolfgang/Session/Session.class.phpÑ      Ñ  ‚™ÿΩ¥      3   com/wolfgang/Session/CookieSessionHandler.class.phpD      D  z¥Ø«¥      2   com/wolfgang/Session/CacheSessionHandler.class.phpS      S  (.¥      (   com/wolfgang/Adapter/Component.class.php        ñ›d°˝      &   com/wolfgang/Adapter/Manager.class.php        ]∂v˝      &   com/wolfgang/Adapter/Adapter.class.php®       ®   ‘ÛΩ ˝      0   com/wolfgang/Extension/Model/Extension.class.phpÍ       Í   ´5¥      *   com/wolfgang/Extension/Extension.class.php∫      ∫  åà¥      *   com/wolfgang/Event/EventListener.class.php¢      ¢  „ÌP$¥      "   com/wolfgang/Event/Event.class.phpŒ      Œ  ﬂT˘1¥      &   com/wolfgang/Event/Component.class.php÷       ÷   S≤x&¥      $   com/wolfgang/Event/Manager.class.phpQ      Q  ®kP√¥      0   com/wolfgang/Controller/SiteController.class.php`      `  Q÷øJ¥      %   com/wolfgang/Controller/Cli.class.php(      (  à‰V¥      ,   com/wolfgang/Controller/Controller.class.php'      '  -$=¥      /   com/wolfgang/Controller/ApiController.class.php|      |  j&‚¥      ,   com/wolfgang/ORM/TableRelationship.class.php        5%—È¥      2   com/wolfgang/ORM/EntityRelationshipGraph.class.php‰      ‰  ‘¥î?¥      $   com/wolfgang/ORM/Component.class.php‘       ‘   5'∂`¥      5   com/wolfgang/ORM/ForeignKeyRelationshipTree.class.php}      }  ‚Xÿw¥      9   com/wolfgang/ORM/ReferencedKeyFieldRelationship.class.php        ùú9¥      (   com/wolfgang/ORM/SchemaManager.class.phpò      ò  WÅ 	¥      6   com/wolfgang/ORM/ForeignKeyFieldRelationship.class.phpæ       æ   ÷ná¥      '   com/wolfgang/ORM/TableManager.class.phpn      n  „µO#¥          com/wolfgang/ORM/Table.class.phpˆ3      ˆ3  …ue£¥      !   com/wolfgang/ORM/Column.class.php/      /  Ì+◊¥      1   com/wolfgang/ORM/EntityRelationshipNode.class.phpØ      Ø  3y·®¥      !   com/wolfgang/ORM/Schema.class.phpî>      î>  •'ÍZ¥      '   com/wolfgang/ORM/MySQLi/Table.class.php›       ›   ª”¢(¥      (   com/wolfgang/ORM/MySQLi/Column.class.php>      >  À™®Û¥      3   com/wolfgang/Model/FlightAwareApiCallList.class.php≥       ≥   óN3Û¥      *   com/wolfgang/Model/RecordHistory.class.phpI	      I	  }QH¯¥      &   com/wolfgang/Model/Component.class.php÷       ÷   M‡Ó1¥      .   com/wolfgang/Model/RecordHistoryList.class.php÷       ÷   ’ïé¥      $   com/wolfgang/Model/Manager.class.php        “b;Å¥      /   com/wolfgang/Model/FlightAwareApiCall.class.php´       ´   √XÆ¥      &   com/wolfgang/Model/ModelList.class.php"9      "9  ®°«)¥      "   com/wolfgang/Model/Model.class.php´A      ´A  !>∂_¥      %   com/wolfgang/I18N/Component.class.php’       ’   ?\"‰¥          com/wolfgang/I18N/I18N.class.php!      !  ◊÷k¥      ,   com/wolfgang/SocialMedia/Component.class.php›       ›   1‘™¥      *   com/wolfgang/SocialMedia/Twitter.class.php        é˝≤ÿ¥      +   com/wolfgang/SocialMedia/Facebook.class.php        Ÿ]öî¥         com/wolfgang/Google/Push.php¥]      ¥]  [Ÿ8¥         com/wolfgang/SQL/Join.class.phpv      v  ~åDN¥      +   com/wolfgang/SQL/StatementManager.class.php{      {  ˙EMx¥      4   com/wolfgang/SQL/Statement/Utility/Explain.class.php£      £  ˇ ”i¥      6   com/wolfgang/SQL/Statement/Utility/Statement.class.phpv      v  HM·¥      8   com/wolfgang/SQL/Statement/DML/InsertStatement.class.php        ƒÜæ†¥      8   com/wolfgang/SQL/Statement/DML/SelectStatement.class.phpﬁ-      ﬁ-  µ„ùº¥      8   com/wolfgang/SQL/Statement/DML/DeleteStatement.class.phpæ      æ  I‹Ë¥      8   com/wolfgang/SQL/Statement/DML/UpdateStatement.class.php        ^Ì÷Í¥      2   com/wolfgang/SQL/Statement/DML/Statement.class.php“	      “	  ⁄ªwË¥      .   com/wolfgang/SQL/Statement/Statement.class.php¸      ¸  4rb{¥      -   com/wolfgang/SQL/Clause/LimitClause.class.phpk      k  ò¸∂=¥      /   com/wolfgang/SQL/Clause/OrderByClause.class.phpy      y  ÔLàg¥      .   com/wolfgang/SQL/Clause/HavingClause.class.php5      5  ≠ôrâ¥      .   com/wolfgang/SQL/Clause/SelectClause.class.php<      <  ÁR¶X¥      .   com/wolfgang/SQL/Clause/DeleteClause.class.php{      {  +ï}¥      /   com/wolfgang/SQL/Clause/GroupByClause.class.php˛      ˛  Z`	’¥      ,   com/wolfgang/SQL/Clause/FromClause.class.phpp;      p;   „®¥      <   com/wolfgang/SQL/Clause/OnDuplicateKeyUpdateClause.class.phpk      k   ‘Ü{¥      .   com/wolfgang/SQL/Clause/UpdateClause.class.phpú      ú  9r∞P¥      -   com/wolfgang/SQL/Clause/WhereClause.class.php        Ë÷B¥      .   com/wolfgang/SQL/Clause/InsertClause.class.php3      3  ≈π¥      (   com/wolfgang/SQL/Clause/Clause.class.phpy      y  @Æ;x¥      8   com/wolfgang/SQL/Expression/FunctionExpression.class.php~      ~  XP¥      8   com/wolfgang/SQL/Expression/DateTimeExpression.class.phpû      û  Ñ{1l¥      /   com/wolfgang/SQL/Expression/Component.class.php·       ·   îï≥¥      @   com/wolfgang/SQL/Expression/ConditionalExpressionGroup.class.php%"      %"  â@¥      9   com/wolfgang/SQL/Expression/CharacterExpression.class.php
       
-  ≈Kk¥      ;   com/wolfgang/SQL/Expression/ConditionalExpression.class.phpp'      p'  ™Ò˙1¥      6   com/wolfgang/SQL/Expression/StringExpression.class.php˜      ˜  Nøj¥      7   com/wolfgang/SQL/Expression/NumericExpression.class.phpΩ      Ω  'áP¥      4   com/wolfgang/SQL/Expression/CaseExpression.class.phpµ       µ   Hπ]¥      7   com/wolfgang/SQL/Expression/BooleanExpression.class.phpÆ      Æ  Â⁄¥      6   com/wolfgang/SQL/Expression/ColumnExpression.class.phpC      C  /:≈À¥      8   com/wolfgang/SQL/Expression/IntervalExpression.class.phpÛ       Û   è•≈¥      0   com/wolfgang/SQL/Expression/Expression.class.php8      8  –äÈª¥      $   com/wolfgang/SQL/Component.class.php        Kãñ+¥          com/wolfgang/Component.class.php§       §   â‘U¥      %   com/wolfgang/Config/IPStack.class.php°       °   !Û…s¥      !   com/wolfgang/Config/Orm.class.phpù       ù   rå ¥      )   com/wolfgang/Config/SocialMedia.class.php¶       ¶   MÊ:Á¥      $   com/wolfgang/Config/Config.class.php"      "  üw¶Ø¥      &   com/wolfgang/Config/Database.class.php∆       ∆   -ıGB¥      '   com/wolfgang/Config/Component.class.phpÿ       ÿ   ÎÎî¥      )   com/wolfgang/Config/FlightAware.class.php¶       ¶   À‘ö¥      "   com/wolfgang/Config/Curl.class.phpû       û   ºÊÒE¥      %   com/wolfgang/Config/Mailing.class.phpƒ       ƒ   ◊«Ê¥      $   com/wolfgang/Config/Google.class.php†       †   œì∆˚¥      '   com/wolfgang/Config/SeaweedFs.class.php‹      ‹  ¡•ø‚¥      #   com/wolfgang/Config/Cache.class.phpü       ü   !»'¥      $   com/wolfgang/Config/Server.class.php†       †   )ÀÃ¥      %   com/wolfgang/Config/Session.class.php¢       ¢   KGc>¥          com/wolfgang/Config/Mq.class.phpú       ú   ïîó.¥      $   com/wolfgang/Config/Logger.class.php°       °   Ø5Ï¿¥      /   com/wolfgang/Config/PaymentProcessing.class.php¨       ¨   ßtë¥      !   com/wolfgang/Config/App.class.phpû       û   
+  ≈Kk¥      ;   com/wolfgang/SQL/Expression/ConditionalExpression.class.phpp'      p'  ™Ò˙1¥      6   com/wolfgang/SQL/Expression/StringExpression.class.phpÁ      Á  ÏRq¥      7   com/wolfgang/SQL/Expression/NumericExpression.class.phpΩ      Ω  'áP¥      4   com/wolfgang/SQL/Expression/CaseExpression.class.phpµ       µ   Hπ]¥      7   com/wolfgang/SQL/Expression/BooleanExpression.class.phpÆ      Æ  Â⁄¥      6   com/wolfgang/SQL/Expression/ColumnExpression.class.phpC      C  /:≈À¥      8   com/wolfgang/SQL/Expression/IntervalExpression.class.phpÛ       Û   è•≈¥      0   com/wolfgang/SQL/Expression/Expression.class.php‚"      ‚"  Òv„‡¥      $   com/wolfgang/SQL/Component.class.php        Kãñ+¥          com/wolfgang/Component.class.php§       §   â‘U¥      %   com/wolfgang/Config/IPStack.class.php°       °   !Û…s¥      !   com/wolfgang/Config/Orm.class.phpù       ù   rå ¥      )   com/wolfgang/Config/SocialMedia.class.php¶       ¶   MÊ:Á¥      $   com/wolfgang/Config/Config.class.php"      "  üw¶Ø¥      &   com/wolfgang/Config/Database.class.php∆       ∆   -ıGB¥      '   com/wolfgang/Config/Component.class.phpÿ       ÿ   ÎÎî¥      )   com/wolfgang/Config/FlightAware.class.php¶       ¶   À‘ö¥      "   com/wolfgang/Config/Curl.class.phpû       û   ºÊÒE¥      %   com/wolfgang/Config/Mailing.class.phpƒ       ƒ   ◊«Ê¥      $   com/wolfgang/Config/Google.class.php†       †   œì∆˚¥      '   com/wolfgang/Config/SeaweedFs.class.php‹      ‹  ¡•ø‚¥      #   com/wolfgang/Config/Cache.class.phpü       ü   !»'¥      $   com/wolfgang/Config/Server.class.php†       †   )ÀÃ¥      %   com/wolfgang/Config/Session.class.php¢       ¢   KGc>¥          com/wolfgang/Config/Mq.class.phpú       ú   ïîó.¥      $   com/wolfgang/Config/Logger.class.php°       °   Ø5Ï¿¥      /   com/wolfgang/Config/PaymentProcessing.class.php¨       ¨   ßtë¥      !   com/wolfgang/Config/App.class.phpû       û   
 7Ö¥      %   com/wolfgang/Encryption/AES.class.phpÄ      Ä  jÔaè¥      )   com/wolfgang/Encryption/OpenSsl.class.php»      »  |¯o¥      6   com/wolfgang/Interfaces/Session/ISession.interface.phpK      K  V¯	¥      =   com/wolfgang/Interfaces/Session/ISessionHandler.interface.phpÀ      À  Ê˙r&¥      0   com/wolfgang/Interfaces/IExtension.interface.php"      "  8AÕ¥      ,   com/wolfgang/Interfaces/IProxy.interface.phpî       î   cÉº'¥      -   com/wolfgang/Interfaces/IEntity.interface.phpñ       ñ   ¡,¥      2   com/wolfgang/Interfaces/Event/IEvent.interface.phpﬂ      ﬂ  hHe¥      :   com/wolfgang/Interfaces/Event/IEventListener.interface.php&      &  ¨ÆO¥      ?   com/wolfgang/Interfaces/Controller/IApiController.interface.php£       £   ìÂ¥      <   com/wolfgang/Interfaces/Controller/IController.interface.php          KËh˜¥      ?   com/wolfgang/Interfaces/Controller/ICliController.interface.php£       £   Â\:ı¥      >   com/wolfgang/Interfaces/IControllerAuthenticator.interface.phpO       O   ≥qõ‘¥      6   com/wolfgang/Interfaces/ICliMarshallable.interface.php7      7  Û¥      .   com/wolfgang/Interfaces/ICommand.interface.php„       „   ûû∑%¥      5   com/wolfgang/Interfaces/IBitManipulator.interface.phpÂ      Â  ïE±¥      1   com/wolfgang/Interfaces/ORM/IColumn.interface.php3	      3	  ¨%ÛÇ¥      1   com/wolfgang/Interfaces/ORM/ISchema.interface.phpÁ      Á  ªôh¥      7   com/wolfgang/Interfaces/ORM/IMySQLiColumn.interface.phpÒ       Ò   ñ≤Ä˝¥      <   com/wolfgang/Interfaces/ORM/ITableRelationship.interface.php        #‘}å¥      0   com/wolfgang/Interfaces/ORM/ITable.interface.phpü      ü  8têÜ¥      7   com/wolfgang/Interfaces/ORM/IQueryBuilder.interface.phpu      u  «‰±-¥      ;   com/wolfgang/Interfaces/ORM/IRelationalSchema.interface.php=      =  …XzE¥      +   com/wolfgang/Interfaces/ISkin.interface.php+      +  Ù$≠§¥      1   com/wolfgang/Interfaces/Model/IUser.interface.php®       ®   Ã¥Í!¥      4   com/wolfgang/Interfaces/Model/IAddress.interface.php        ô|a¥      6   com/wolfgang/Interfaces/Model/IModelList.interface.php        ÙÆ∏Z¥      6   com/wolfgang/Interfaces/Model/IEncrypted.interface.php        W(Ö?¥      8   com/wolfgang/Interfaces/Model/IBridgeModel.interface.php;      ;  8êÓ¥      2   com/wolfgang/Interfaces/Model/IModel.interface.phpÜ      Ü  hî¥(¥      5   com/wolfgang/Interfaces/Model/ITimezone.interface.phpË      Ë  xi\¥      7   com/wolfgang/Interfaces/Model/ISearchable.interface.php        Rƒy¥      F   com/wolfgang/Interfaces/SQL/Statement/Utility/IStatement.interface.php        B¥Ï≤¥      D   com/wolfgang/Interfaces/SQL/Statement/ISelectStatement.interface.phpÙ
       Ù
   ∑Qÿˆ¥      >   com/wolfgang/Interfaces/SQL/Statement/IStatement.interface.php•       •   ,µ∂›¥      H   com/wolfgang/Interfaces/SQL/Statement/DML/IDeleteStatement.interface.php        !◊¥      H   com/wolfgang/Interfaces/SQL/Statement/DML/IUpdateStatement.interface.phpÜ      Ü  à¢Ó¥      B   com/wolfgang/Interfaces/SQL/Statement/DML/IStatement.interface.php        ®“‡L¥      E   com/wolfgang/Interfaces/SQL/Statement/DML/IDMLStatement.interface.php        
@@ -458,16 +459,16 @@ __HALT_COMPILER(); ?>
       h
   ]Ag¥      .   com/wolfgang/Util/ApplicationCommand.class.php        [˘Ó¥      6   com/wolfgang/Util/ExtendsModelFilterIterator.class.php…      …  ô.–ƒ¥      !   com/wolfgang/Util/Token.class.php/      /  ”Ôâ€¥      2   com/wolfgang/Util/Iterator/RegexIterator.class.phpb      b  ˇÇ‘¥      %   com/wolfgang/Util/Component.class.php’       ’   iııÊ¥      &   com/wolfgang/Util/Filesystem.class.php'      '  ÌaUV¥      ,   com/wolfgang/Util/EmailContactList.class.php∞       ∞   m&4#˝      "   com/wolfgang/Util/Xhprof.class.phpä      ä  z†ø)¥      '   com/wolfgang/Util/FlightAware.class.php¶
       ¶
-  ∆ƒÌ      (   com/wolfgang/Util/EmailContact.class.phpG      G  9ºª{¥      %   com/wolfgang/Util/CliWriter.class.php⁄      ⁄  Æ~/ò¥      #   com/wolfgang/Util/Strings.class.phpU      U  £SK¥      "   com/wolfgang/Util/Cookie.class.php+      +  mv∑¥          com/wolfgang/Util/Curl.class.phpÉ      É  Tîc*¥          com/wolfgang/Util/UUID.class.phpñ      ñ  sÊG(Ì      %   com/wolfgang/Util/LocalFile.class.php          ìˆj¥      &   com/wolfgang/Util/CLICommand.class.php‚      ‚  	,Å“¥      !   com/wolfgang/Util/GeoIP.class.php”      ”  à`≥æ¥      &   com/wolfgang/Util/ModelDelta.class.phpb      b  Ò√¥      $   com/wolfgang/Util/Password.class.php	      	  Çd2¥      '   com/wolfgang/Util/ContactList.class.php£       £   ›ÅÈT˝      $   com/wolfgang/Util/Minifier.class.phpê      ê  Ê∞†B¥      /   com/wolfgang/Util/DataTableMarshaller.class.php2      2  ˆˇëu¥      "   com/wolfgang/Util/LatLng.class.php¬      ¬  wn®¥      "   com/wolfgang/Util/Arrays.class.phpv      v  ≠;Í¥      +   com/wolfgang/Util/JSONPMarshaller.class.phpø      ø  9à!¥      #   com/wolfgang/Util/Numbers.class.php[      [  k-V¥      !   com/wolfgang/Util/Delta.class.phpB      B  ∫∞≈*¥          com/wolfgang/Util/Bots.class.phpp      p  √ñYe¥      %   com/wolfgang/Util/Validator.class.php        ÿ+Nq¥      .   com/wolfgang/Util/Logger/GelfMessage.class.php°      °  ˝vçi¥      -   com/wolfgang/Util/Logger/HTTPLogger.class.phpG      G  ±∂%Ó¥      ,   com/wolfgang/Util/Logger/Component.class.php‚       ‚   ?õŸ¥      ,   com/wolfgang/Util/Logger/UDPLogger.class.php@      @   =*Ö¥      -   com/wolfgang/Util/Logger/FileLogger.class.phps      s  Ëe–¥      H   com/wolfgang/Util/Logger/Configuration/FileLoggerConfiguration.class.phpD      D  ≥HKU¥      )   com/wolfgang/Util/Logger/Logger.class.php¨      ¨  √˚Ìî¥      %   com/wolfgang/Util/Inflector.class.phpŒ      Œ  íZÀg¥      (   com/wolfgang/Util/UploadedFile.class.php«      «  3Dk˝¥      2   com/wolfgang/Util/AutoCompleteMarshaller.class.php&      &  (Z÷d¥         com/wolfgang/Skin.class.phpk      k  ]Ã9¥      )   com/wolfgang/Database/Component.class.php‡       ‡   > »c¥      3   com/wolfgang/Database/MySQL/BackupManager.class.php≥       ≥   C˘‘˜¥      /   com/wolfgang/Database/MySQL/Component.class.phpﬂ       ﬂ   =ôë/¥      /   com/wolfgang/Database/MySQL/ResultSet.class.php{	      {	  gRb[Ì      0   com/wolfgang/Database/MySQL/Connection.class.phpK      K  ßæ˝      -   com/wolfgang/Database/DriverManager.class.phpÃ
+  ∆ƒ˝      (   com/wolfgang/Util/EmailContact.class.phpG      G  9ºª{¥      %   com/wolfgang/Util/CliWriter.class.php⁄      ⁄  Æ~/ò¥      #   com/wolfgang/Util/Strings.class.phpU      U  £SK¥      "   com/wolfgang/Util/Cookie.class.php+      +  mv∑¥          com/wolfgang/Util/Curl.class.phpÉ      É  Tîc*¥          com/wolfgang/Util/UUID.class.phpñ      ñ  sÊG(˝      %   com/wolfgang/Util/LocalFile.class.php          ìˆj¥      &   com/wolfgang/Util/CLICommand.class.php‚      ‚  	,Å“¥      !   com/wolfgang/Util/GeoIP.class.php8	      8	  òá+∆¥      &   com/wolfgang/Util/ModelDelta.class.phpb      b  Ò√¥      $   com/wolfgang/Util/Password.class.php	      	  Çd2¥      '   com/wolfgang/Util/ContactList.class.php£       £   ›ÅÈT˝      $   com/wolfgang/Util/Minifier.class.phpê      ê  Ê∞†B¥      /   com/wolfgang/Util/DataTableMarshaller.class.php2      2  ˆˇëu¥      "   com/wolfgang/Util/LatLng.class.php¬      ¬  wn®¥      "   com/wolfgang/Util/Arrays.class.phpv      v  ≠;Í¥      +   com/wolfgang/Util/JSONPMarshaller.class.phpø      ø  9à!¥      #   com/wolfgang/Util/Numbers.class.php[      [  k-V¥      !   com/wolfgang/Util/Delta.class.phpB      B  ∫∞≈*¥          com/wolfgang/Util/Bots.class.phpp      p  √ñYe¥      %   com/wolfgang/Util/Validator.class.php        ÿ+Nq¥      .   com/wolfgang/Util/Logger/GelfMessage.class.php°      °  ˝vçi¥      -   com/wolfgang/Util/Logger/HTTPLogger.class.phpG      G  ±∂%Ó¥      ,   com/wolfgang/Util/Logger/Component.class.php‚       ‚   ?õŸ¥      ,   com/wolfgang/Util/Logger/UDPLogger.class.php@      @   =*Ö¥      -   com/wolfgang/Util/Logger/FileLogger.class.phps      s  Ëe–¥      H   com/wolfgang/Util/Logger/Configuration/FileLoggerConfiguration.class.phpD      D  ≥HKU¥      )   com/wolfgang/Util/Logger/Logger.class.php¨      ¨  √˚Ìî¥      %   com/wolfgang/Util/Inflector.class.phpŒ      Œ  íZÀg¥      (   com/wolfgang/Util/UploadedFile.class.php«      «  3Dk˝¥      2   com/wolfgang/Util/AutoCompleteMarshaller.class.php&      &  (Z÷d¥         com/wolfgang/Skin.class.phpk      k  ]Ã9¥      )   com/wolfgang/Database/Component.class.php‡       ‡   > »c¥      3   com/wolfgang/Database/MySQL/BackupManager.class.php≥       ≥   C˘‘˜¥      /   com/wolfgang/Database/MySQL/Component.class.phpﬂ       ﬂ   =ôë/¥      /   com/wolfgang/Database/MySQL/ResultSet.class.php{	      {	  gRb[˝      0   com/wolfgang/Database/MySQL/Connection.class.phpK      K  ßæ˝      -   com/wolfgang/Database/DriverManager.class.phpÃ
       Ã
-  ?$5–¥      )   com/wolfgang/Database/ResultSet.class.php†      †  K⁄#Ì      *   com/wolfgang/Database/Connection.class.php=      =  ûˆ¥ΩÌ      -   com/wolfgang/Cloud/Amazon/S3/Client.class.phpa      a  3Ωß¥      0   com/wolfgang/Cloud/Amazon/S3/SeaweedFs.class.phpg      g  ›ÔΩ¥      2   com/wolfgang/PaymentProcessing/Component.class.php‚       ‚   ÌãûM¥      /   com/wolfgang/PaymentProcessing/Stripe.class.php–C      –C  eM˚é¥      /   com/wolfgang/PaymentProcessing/Paypal.class.phpd      d  À¯˝CÌ      *   com/wolfgang/Proxy/ORM/Component.class.php⁄       ⁄   ™ı"â¥      &   com/wolfgang/Proxy/ORM/Table.class.php        ÒLl¥      ,   com/wolfgang/Application/Component.class.phpŸ       Ÿ   —°ù¶¥      *   com/wolfgang/Application/Context.class.php+      +   uZ}¥      &   com/wolfgang/Application/Cli.class.php        ŸÊ"9¥      .   com/wolfgang/Application/Application.class.php∂5      ∂5  bQÑ¥      &   com/wolfgang/Application/Api.class.php…      …  …ÙµÅ¥      '   com/wolfgang/Application/Site.class.phpí      í  kñ_a¥      $   com/wolfgang/MQ/AMQP/Queue.class.php£       £   ˇû†Ì      (   com/wolfgang/MQ/AMQP/Component.class.phpÿ       ÿ   ˚ì≤ñ¥      '   com/wolfgang/MQ/AMQP/Exchange.class.php˝      ˝  =-óvÌ      &   com/wolfgang/MQ/AMQP/Channel.class.phph      h  !∆Ì      )   com/wolfgang/MQ/AMQP/Connection.class.php≈      ≈  ˙–§Ì      6   com/wolfgang/Exceptions/Filesystem/Exception.class.php¸      ¸  Hª¥      B   com/wolfgang/Exceptions/Filesystem/FileNotExistException.class.php◊      ◊  •xØÂ¥      /   com/wolfgang/Exceptions/ClassNotFound.class.php]      ]  E9mô¥      3   com/wolfgang/Exceptions/Session/Exception.class.phpì      ì  ﬁ»∑Ç¥      7   com/wolfgang/Exceptions/UnauthorizedException.class.phpß      ß  £z-∫¥      -   com/wolfgang/Exceptions/AppNotFound.class.php[      [  †
-≠:¥      <   com/wolfgang/Exceptions/ORM/TableNotExistException.class.php≠      ≠  éΩFk¥      /   com/wolfgang/Exceptions/ORM/Exception.class.phpõ      õ  -ÍZV¥      1   com/wolfgang/Exceptions/Model/Exception.class.phpõ      õ  Q{Æˆ¥      <   com/wolfgang/Exceptions/Model/InvalidDataException.class.php¡       ¡   ≈hº_¥      6   com/wolfgang/Exceptions/SQL/Clause/Exception.class.phpò      ò  ä?T¥      /   com/wolfgang/Exceptions/SQL/Exception.class.phpô      ô  q<…I¥      =   com/wolfgang/Exceptions/SQL/ColumnNotExistException.class.php®      ®  LÜæ¥      6   com/wolfgang/Exceptions/Encryption/Exception.class.php†      †  RJj¥      =   com/wolfgang/Exceptions/Encryption/OpenSslException.class.php°      °  Hﬁén¥      0   com/wolfgang/Exceptions/SMTP/Exception.class.php∑       ∑   ˆ˝¥      +   com/wolfgang/Exceptions/Exception.class.php€      €  ôœ„≠¥      J   com/wolfgang/Exceptions/Database/UnattainableConnectionException.class.phpµ      µ  ˆ™—i¥      4   com/wolfgang/Exceptions/Database/Exception.class.phpû      û  AUãx¥      =   com/wolfgang/Exceptions/PaymentProcessing/Exception.class.php“      “  ÇdÜµ¥      D   com/wolfgang/Exceptions/PaymentProcessing/Stripe/Exception.class.php        ﬂÌº¥      7   com/wolfgang/Exceptions/InvalidStateException.class.php∂       ∂   ¥¶òƒ¥      7   com/wolfgang/Exceptions/IllegalStateException.class.phpô      ô  à·"Q¥      3   com/wolfgang/Exceptions/MQ/AMQP/Exception.class.phpÔ       Ô   ipÒÔ¥      1   com/wolfgang/Exceptions/Cache/Exception.class.php˘      ˘  ="Æê¥      >   com/wolfgang/Exceptions/Cache/UnattainableConnection.class.phpn      n  ˛1ìm¥      6   com/wolfgang/Exceptions/Templating/Exception.class.php°      °  jnæØ¥      F   com/wolfgang/Exceptions/Templating/TemplateNotExistException.class.php£      £  ˆDj¥      :   com/wolfgang/Exceptions/InvalidArgumentException.class.phpπ       π   ôÓiÍ¥      8   com/wolfgang/Exceptions/Routing/RouteException.class.phpö      ö  ,…Ê‰¥      3   com/wolfgang/Exceptions/Routing/Exception.class.php∏       ∏   ùﬂ∏≥¥      ?   com/wolfgang/Exceptions/Routing/NoSuchActionException.class.phpl      l  ãÑ˙	¥      9   com/wolfgang/Exceptions/Message/HTTP/BadRequest.class.php$      $  ‘â¥      D   com/wolfgang/Exceptions/Message/HTTP/UnauthorizedException.class.php∆      ∆  ÆGhB¥      M   com/wolfgang/Exceptions/Message/HTTP/InvalidHttpStatusCodeException.class.phpË      Ë  9$\¥      8   com/wolfgang/Exceptions/Message/HTTP/Exception.class.phpu      u  Ω√s~¥      A   com/wolfgang/Exceptions/Message/HTTP/ServiceUnavailable.class.php‹      ‹  –Ëπ¥      @   com/wolfgang/Exceptions/Message/HTTP/NotFoundException.class.php∑      ∑  •Yñ◊¥      B   com/wolfgang/Exceptions/Message/HTTP/InternalServerError.class.phpâ      â  †î¿¥      0   com/wolfgang/Exceptions/MethodNotFound.class.php^      ^  È‹ƒ¥      ;   com/wolfgang/Exceptions/IllegalOperationException.class.phpÛ       Û   |Ó±ﬁ¥      :   com/wolfgang/Exceptions/IllegalArgumentException.class.phpú      ú  Ô|{¥      3   com/wolfgang/Exceptions/Network/Exception.class.php≥       ≥   „9◊ú¥      3   com/wolfgang/Exceptions/Mailing/Exception.class.phpÂ       Â   ±ÎÛ¥      ?   com/wolfgang/Exceptions/MethodNotImplementedException.class.php”      ”  GR:ó¥      7   com/wolfgang/Exceptions/NoSuchMethodException.class.phpd      d  gõô|¥      4   com/wolfgang/Exceptions/Encoding/Exception.class.php…      …  b–üZ¥      9   com/wolfgang/Exceptions/Encoding/JSON/Exception.class.php©      ©  πî@¥      ?   com/wolfgang/Exceptions/UnsupportedOperationException.class.php¢      ¢  “›Ù¥      &   com/wolfgang/Cache/Memcached.class.phpÚ      Ú  e3Ì      &   com/wolfgang/Cache/Component.class.php◊       ◊   Uu˜zÌ      #   com/wolfgang/Cache/Cacher.class.php+      +  ¿∑E
-Ì      +   com/wolfgang/Templating/Templater.class.php"      "  '∫ï£¥      +   com/wolfgang/Templating/Component.class.php‹       ‹   ¡åÀı¥      (   com/wolfgang/Templating/Smarty.class.phpπ'      π'  Bê¶¥      2   com/wolfgang/Dispatching/EventDispatcher.class.php
+  ?$5–¥      )   com/wolfgang/Database/ResultSet.class.php†      †  K⁄#˝      *   com/wolfgang/Database/Connection.class.php=      =  ûˆ¥Ω˝      -   com/wolfgang/Cloud/Amazon/S3/Client.class.phpa      a  3Ωß¥      0   com/wolfgang/Cloud/Amazon/S3/SeaweedFs.class.phpg      g  ›ÔΩ¥      2   com/wolfgang/PaymentProcessing/Component.class.php‚       ‚   ÌãûM¥      /   com/wolfgang/PaymentProcessing/Stripe.class.php–C      –C  eM˚é¥      /   com/wolfgang/PaymentProcessing/Paypal.class.phpd      d  À¯˝C˝      *   com/wolfgang/Proxy/ORM/Component.class.php⁄       ⁄   ™ı"â¥      &   com/wolfgang/Proxy/ORM/Table.class.php        ÒLl¥      ,   com/wolfgang/Application/Component.class.phpŸ       Ÿ   —°ù¶¥      *   com/wolfgang/Application/Context.class.php41      41  éõ!Y¥      &   com/wolfgang/Application/Cli.class.php        ŸÊ"9¥      .   com/wolfgang/Application/Application.class.php∂5      ∂5  bQÑ¥      &   com/wolfgang/Application/Api.class.php…      …  …ÙµÅ¥      '   com/wolfgang/Application/Site.class.phpí      í  kñ_a¥      $   com/wolfgang/MQ/AMQP/Queue.class.php£       £   ˇû†˝      (   com/wolfgang/MQ/AMQP/Component.class.phpÿ       ÿ   ˚ì≤ñ¥      '   com/wolfgang/MQ/AMQP/Exchange.class.php˝      ˝  =-óv˝      &   com/wolfgang/MQ/AMQP/Channel.class.phph      h  !∆˝      )   com/wolfgang/MQ/AMQP/Connection.class.php≈      ≈  ˙–§˝      6   com/wolfgang/Exceptions/Filesystem/Exception.class.php¸      ¸  Hª¥      B   com/wolfgang/Exceptions/Filesystem/FileNotExistException.class.php◊      ◊  •xØÂ¥      /   com/wolfgang/Exceptions/ClassNotFound.class.php]      ]  E9mô¥      3   com/wolfgang/Exceptions/Session/Exception.class.phpì      ì  ﬁ»∑Ç¥      7   com/wolfgang/Exceptions/UnauthorizedException.class.phpß      ß  £z-∫¥      -   com/wolfgang/Exceptions/AppNotFound.class.php[      [  †
+≠:¥      <   com/wolfgang/Exceptions/ORM/TableNotExistException.class.php≠      ≠  éΩFk¥      /   com/wolfgang/Exceptions/ORM/Exception.class.phpõ      õ  -ÍZV¥      1   com/wolfgang/Exceptions/Model/Exception.class.phpõ      õ  Q{Æˆ¥      <   com/wolfgang/Exceptions/Model/InvalidDataException.class.php¡       ¡   ≈hº_¥      6   com/wolfgang/Exceptions/SQL/Clause/Exception.class.phpò      ò  ä?T¥      /   com/wolfgang/Exceptions/SQL/Exception.class.phpô      ô  q<…I¥      =   com/wolfgang/Exceptions/SQL/ColumnNotExistException.class.php®      ®  LÜæ¥      6   com/wolfgang/Exceptions/Encryption/Exception.class.php†      †  RJj¥      =   com/wolfgang/Exceptions/Encryption/OpenSslException.class.php°      °  Hﬁén¥      0   com/wolfgang/Exceptions/SMTP/Exception.class.php∑       ∑   ˆ˝¥      +   com/wolfgang/Exceptions/Exception.class.php€      €  ôœ„≠¥      J   com/wolfgang/Exceptions/Database/UnattainableConnectionException.class.phpµ      µ  ˆ™—i¥      4   com/wolfgang/Exceptions/Database/Exception.class.phpû      û  AUãx¥      =   com/wolfgang/Exceptions/PaymentProcessing/Exception.class.php“      “  ÇdÜµ¥      D   com/wolfgang/Exceptions/PaymentProcessing/Stripe/Exception.class.php        ﬂÌº¥      7   com/wolfgang/Exceptions/InvalidStateException.class.php∂       ∂   ¥¶òƒ¥      7   com/wolfgang/Exceptions/IllegalStateException.class.phpô      ô  à·"Q¥      3   com/wolfgang/Exceptions/MQ/AMQP/Exception.class.phpÔ       Ô   ipÒÔ¥      1   com/wolfgang/Exceptions/Cache/Exception.class.php˘      ˘  ="Æê¥      >   com/wolfgang/Exceptions/Cache/UnattainableConnection.class.phpn      n  ˛1ìm¥      6   com/wolfgang/Exceptions/Templating/Exception.class.php°      °  jnæØ¥      F   com/wolfgang/Exceptions/Templating/TemplateNotExistException.class.php£      £  ˆDj¥      :   com/wolfgang/Exceptions/InvalidArgumentException.class.phpπ       π   ôÓiÍ¥      8   com/wolfgang/Exceptions/Routing/RouteException.class.phpö      ö  ,…Ê‰¥      3   com/wolfgang/Exceptions/Routing/Exception.class.php∏       ∏   ùﬂ∏≥¥      ?   com/wolfgang/Exceptions/Routing/NoSuchActionException.class.phpl      l  ãÑ˙	¥      9   com/wolfgang/Exceptions/Message/HTTP/BadRequest.class.php$      $  ‘â¥      D   com/wolfgang/Exceptions/Message/HTTP/UnauthorizedException.class.php∆      ∆  ÆGhB¥      M   com/wolfgang/Exceptions/Message/HTTP/InvalidHttpStatusCodeException.class.phpË      Ë  9$\¥      8   com/wolfgang/Exceptions/Message/HTTP/Exception.class.phpu      u  Ω√s~¥      A   com/wolfgang/Exceptions/Message/HTTP/ServiceUnavailable.class.php‹      ‹  –Ëπ¥      @   com/wolfgang/Exceptions/Message/HTTP/NotFoundException.class.php∑      ∑  •Yñ◊¥      B   com/wolfgang/Exceptions/Message/HTTP/InternalServerError.class.phpâ      â  †î¿¥      0   com/wolfgang/Exceptions/MethodNotFound.class.php^      ^  È‹ƒ¥      ;   com/wolfgang/Exceptions/IllegalOperationException.class.phpÛ       Û   |Ó±ﬁ¥      :   com/wolfgang/Exceptions/IllegalArgumentException.class.phpú      ú  Ô|{¥      3   com/wolfgang/Exceptions/Network/Exception.class.php≥       ≥   „9◊ú¥      3   com/wolfgang/Exceptions/Mailing/Exception.class.phpÂ       Â   ±ÎÛ¥      ?   com/wolfgang/Exceptions/MethodNotImplementedException.class.php”      ”  GR:ó¥      7   com/wolfgang/Exceptions/NoSuchMethodException.class.phpd      d  gõô|¥      4   com/wolfgang/Exceptions/Encoding/Exception.class.php…      …  b–üZ¥      9   com/wolfgang/Exceptions/Encoding/JSON/Exception.class.php©      ©  πî@¥      ?   com/wolfgang/Exceptions/UnsupportedOperationException.class.php¢      ¢  “›Ù¥      &   com/wolfgang/Cache/Memcached.class.phpÚ      Ú  e3˝      &   com/wolfgang/Cache/Component.class.php◊       ◊   Uu˜z˝      #   com/wolfgang/Cache/Cacher.class.php+      +  ¿∑E
+˝      +   com/wolfgang/Templating/Templater.class.php"      "  '∫ï£¥      +   com/wolfgang/Templating/Component.class.php‹       ‹   ¡åÀı¥      (   com/wolfgang/Templating/Smarty.class.phpπ'      π'  Bê¶¥      2   com/wolfgang/Dispatching/EventDispatcher.class.php
       
-  ÔÙﬂ&¥      ,   com/wolfgang/Dispatching/Component.class.php›       ›   Ï§\P¥      -   com/wolfgang/Dispatching/Dispatcher.class.phpi      i  ì˛kE¥      (   com/wolfgang/Routing/Component.class.phpÿ       ÿ   _‰éé¥      (   com/wolfgang/Routing/HttpRoute.class.php*      *  Úª<¥      $   com/wolfgang/Routing/Route.class.php        §P5C¥      )   com/wolfgang/Routing/HttpRouter.class.phpı      ı   Úl¥      %   com/wolfgang/Routing/Router.class.php]      ]  IŸœy¥      (   com/wolfgang/Routing/CliRouter.class.php‚      ‚  ßÈ ¥      '   com/wolfgang/Routing/CliRoute.class.phpã	      ã	  ≠˝¥      &   com/wolfgang/Message/Message.class.php        )úË¥      +   com/wolfgang/Message/HTTP/Message.class.php)      )  %T‰ÿ¥      +   com/wolfgang/Message/HTTP/Request.class.phpà      à  ˘d≈å¥      .   com/wolfgang/Message/HTTP/ApiRequest.class.php±      ±  ahØ¥      ,   com/wolfgang/Message/HTTP/Response.class.php        :X∑b¥      +   com/wolfgang/Message/SMTP/Message.class.phpÈ      È  ñ™¯Î¥      *   com/wolfgang/Message/CLI/Message.class.php@      @  ÕM·6¥      ,   com/wolfgang/Message/CLI/Component.class.phpÕ       Õ   
-r≠¥      *   com/wolfgang/Message/CLI/Request.class.php&      &  ıõ¥      +   com/wolfgang/Message/CLI/Response.class.phpÉ      É  ª±Éï¥      (   com/wolfgang/Network/Component.class.phpÅ       Å   Ù-Eg¥      *   com/wolfgang/Network/Uri/UriPath.class.php‡       ‡   Ï‚›¢¥      &   com/wolfgang/Network/Uri/Uri.class.php≠      ≠  4SÒg¥      *   com/wolfgang/Network/Uri/DataUri.class.php        9∆hï¥      &   com/wolfgang/Network/Uri/Dsn.class.phpf      f  ‚›[é¥      !   com/wolfgang/BaseObject.class.php          åæ∏¥      )   com/wolfgang/Auth/CliController.class.php¥      ¥  xn¥      &   com/wolfgang/Auth/Controller.class.phpÓ      Ó  …ù≠¨¥      )   com/wolfgang/Auth/ApiController.class.phpi      i  eæ±&¥      *   com/wolfgang/Structure/Component.class.php‹       ‹   ≈Sb£¥      >   com/wolfgang/Structure/Graph/EntityRelationshipGraph.class.php»      »  ›ñÊ…¥      0   com/wolfgang/Structure/Graph/Component.class.phpı       ı   ôë¥      9   com/wolfgang/Structure/Graph/EntityRelationship.class.phpP      P  e∑¸Ø¥      0   com/wolfgang/Structure/Graph/GraphNode.class.php?      ?  ∆ öπ¥      ,   com/wolfgang/Structure/Graph/Graph.class.phpÃ      Ã  lWgÜ¥      %   com/wolfgang/Structure/Node.class.php        HNØ¥      /   com/wolfgang/Structure/Tree/Component.class.phpÛ       Û   íÊr¥      *   com/wolfgang/Structure/Tree/Tree.class.php	      	  *g˝¥¥      .   com/wolfgang/Structure/Tree/RoseTree.class.phpU      U  ©k∑√¥      2   com/wolfgang/Structure/Tree/RoseTreeNode.class.php˜      ˜  ´Ò¥      .   com/wolfgang/Structure/Tree/TreeNode.class.phpm
+  ÔÙﬂ&¥      ,   com/wolfgang/Dispatching/Component.class.php›       ›   Ï§\P¥      -   com/wolfgang/Dispatching/Dispatcher.class.phpÖ      Ö  ëÏﬂp¥      (   com/wolfgang/Routing/Component.class.phpÿ       ÿ   _‰éé¥      (   com/wolfgang/Routing/HttpRoute.class.php        ‚o§Ü¥      $   com/wolfgang/Routing/Route.class.php        §P5C¥      )   com/wolfgang/Routing/HttpRouter.class.php|      |  tŒ~¥      %   com/wolfgang/Routing/Router.class.php]      ]  IŸœy¥      (   com/wolfgang/Routing/CliRouter.class.php‚      ‚  ßÈ ¥      '   com/wolfgang/Routing/CliRoute.class.phpã	      ã	  ≠˝¥      &   com/wolfgang/Message/Message.class.php        )úË¥      +   com/wolfgang/Message/HTTP/Message.class.php)      )  %T‰ÿ¥      +   com/wolfgang/Message/HTTP/Request.class.phpà      à  ˘d≈å¥      .   com/wolfgang/Message/HTTP/ApiRequest.class.php±      ±  ahØ¥      ,   com/wolfgang/Message/HTTP/Response.class.php        :X∑b¥      +   com/wolfgang/Message/SMTP/Message.class.phpÈ      È  ñ™¯Î¥      *   com/wolfgang/Message/CLI/Message.class.php@      @  ÕM·6¥      ,   com/wolfgang/Message/CLI/Component.class.phpÕ       Õ   
+r≠¥      *   com/wolfgang/Message/CLI/Request.class.php&      &  ıõ¥      +   com/wolfgang/Message/CLI/Response.class.phpÉ      É  ª±Éï¥      -   com/wolfgang/Attribute/HTTP/RequestMethod.phpö      ö  ƒì¥      (   com/wolfgang/Network/Component.class.phpÅ       Å   Ù-Eg¥      *   com/wolfgang/Network/Uri/UriPath.class.php‡       ‡   Ï‚›¢¥      &   com/wolfgang/Network/Uri/Uri.class.php≠      ≠  4SÒg¥      *   com/wolfgang/Network/Uri/DataUri.class.php        9∆hï¥      &   com/wolfgang/Network/Uri/Dsn.class.phpf      f  ‚›[é¥      !   com/wolfgang/BaseObject.class.php          åæ∏¥      )   com/wolfgang/Auth/CliController.class.php¥      ¥  xn¥      &   com/wolfgang/Auth/Controller.class.phpÓ      Ó  …ù≠¨¥      )   com/wolfgang/Auth/ApiController.class.phpi      i  eæ±&¥      *   com/wolfgang/Structure/Component.class.php‹       ‹   ≈Sb£¥      >   com/wolfgang/Structure/Graph/EntityRelationshipGraph.class.php»      »  ›ñÊ…¥      0   com/wolfgang/Structure/Graph/Component.class.phpı       ı   ôë¥      9   com/wolfgang/Structure/Graph/EntityRelationship.class.phpP      P  e∑¸Ø¥      0   com/wolfgang/Structure/Graph/GraphNode.class.php?      ?  ∆ öπ¥      ,   com/wolfgang/Structure/Graph/Graph.class.phpÃ      Ã  lWgÜ¥      %   com/wolfgang/Structure/Node.class.php        HNØ¥      /   com/wolfgang/Structure/Tree/Component.class.phpÛ       Û   íÊr¥      *   com/wolfgang/Structure/Tree/Tree.class.php	      	  *g˝¥¥      .   com/wolfgang/Structure/Tree/RoseTree.class.phpU      U  ©k∑√¥      2   com/wolfgang/Structure/Tree/RoseTreeNode.class.php˜      ˜  ´Ò¥      .   com/wolfgang/Structure/Tree/TreeNode.class.phpm
       m
-  ‹´çÙ¥      &   com/wolfgang/Mailing/Mailman.class.phpó      ó  ,&™&Ì      (   com/wolfgang/Mailing/Component.class.php‡       ‡   N/'¥      #   com/wolfgang/StringObject.class.php,      ,  #i¬ﬂ¥      %   com/wolfgang/Date/Component.class.php’       ’   *úW¥          com/wolfgang/Date/Time.class.phpΩ      Ω  «˙&Z¥      $   com/wolfgang/Date/DateTime.class.phpÍ      Í  ÀmR‰¥      $   com/wolfgang/Encoding/JSON.class.phpv      v  ±ó°ç¥      )   com/wolfgang/Encoding/Component.class.php⁄       ⁄   0¸⁄é¥      &   com/wolfgang/Encoding/Base64.class.php4      4  ÖÙMÂ¥      <?php
+  ‹´çÙ¥      &   com/wolfgang/Mailing/Mailman.class.phpó      ó  ,&™&˝      (   com/wolfgang/Mailing/Component.class.php‡       ‡   N/'¥      #   com/wolfgang/StringObject.class.php,      ,  #i¬ﬂ¥      %   com/wolfgang/Date/Component.class.php’       ’   *úW¥          com/wolfgang/Date/Time.class.phpΩ      Ω  «˙&Z¥      $   com/wolfgang/Date/DateTime.class.phpÍ      Í  ÀmR‰¥      $   com/wolfgang/Encoding/JSON.class.phpv      v  ±ó°ç¥      )   com/wolfgang/Encoding/Component.class.php⁄       ⁄   0¸⁄é¥      &   com/wolfgang/Encoding/Base64.class.php4      4  ÖÙMÂ¥      <?php
 
 namespace Wolfgang\Traits;
 
@@ -6979,7 +6980,7 @@ abstract class Model extends Component implements IModel, IMarshallable {
 	}
 
 	/**
-	 * Does a hard deleted on the database record this instance represents
+	 * Does a hard delete on the database record this instance represents
 	 *
 	 * @return Model A reference to this instance
 	 */
@@ -11857,7 +11858,6 @@ final class ConditionalExpression extends Expression implements IConditionalExpr
 namespace Wolfgang\SQL\Expression;
 
 use Stringable;
-
 //Wolfgang
 use Wolfgang\Exceptions\IllegalStateException;
 use Wolfgang\Util\LatLng;
@@ -11878,87 +11878,88 @@ use Wolfgang\Interfaces\SQL\Statement\DML\IDeleteStatement;
  * @author Ramone Burrell <ramone@ramoneburrell.com>
  * @since Version 1.0.0
  */
-final class StringExpression extends CharacterExpression {
+final class StringExpression extends CharacterExpression
+{
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\SQL\Expression\CharacterExpression::__toString()
+     */
+    public function __toString()
+    {
+        $expression = null;
 
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\SQL\Expression\CharacterExpression::__toString()
-	 */
-	public function __toString ( ) {
-		$expression = null;
+        try {
+            $connection = null;
+            $clause = $this->getClause();
 
-		try {
-			$connection = null;
-			$clause = $this->getClause();
+            if (($clause instanceof IDeleteClause)) {
+                $connection = $clause->getStatement()->getFromClause()->getTableReferences()->offsetGet(0)->getSchema()->getConnection();
+            } elseif (($clause instanceof IFromClause)) {
+                $connection = $clause->getTableReferences()->offsetGet(0)->getSchema()->getConnection();
+            } elseif (($clause instanceof IInsertClause)) {
+                $connection = $clause->getTableReference()->getSchema()->getConnection();
+            } elseif (($connection instanceof ISelectClause)) {
+                throw new ComponentException("Unable to retrieve connection from select clause");
+            } elseif (($clause instanceof IUpdateClause)) {
+                $connection = $clause->getTableReference()->getSchema()->getConnection();
+            } elseif (($clause instanceof IWhereClause)) {
+                $statement = $clause->getStatement();
 
-			if ( ($clause instanceof IDeleteClause) ) {
-				$connection = $clause->getStatement()->getFromClause()->getTableReferences()->offsetGet( 0 )->getSchema()->getConnection();
-			} else if ( ($clause instanceof IFromClause) ) {
-				$connection = $clause->getTableReferences()->offsetGet( 0 )->getSchema()->getConnection();
-			} else if ( ($clause instanceof IInsertClause) ) {
-				$connection = $clause->getTableReference()->getSchema()->getConnection();
-			} else if ( ($connection instanceof ISelectClause) ) {
-				throw new ComponentException( "Unable to retrieve connection from select clause" );
-			} else if ( ($clause instanceof IUpdateClause) ) {
-				$connection = $clause->getTableReference()->getSchema()->getConnection();
-			} else if ( ($clause instanceof IWhereClause) ) {
-				$statement = $clause->getStatement();
+                if (($statement instanceof ISelectStatement) || ($statement instanceof IDeleteStatement)) {
+                    $connection = $statement->getFromClause()->getTableReferences()->offsetGet(0)->getSchema()->getConnection();
+                } elseif (($statement instanceof IUpdateStatement)) {
+                    $connection = $statement->getUpdateClause()->getTableReference()->getSchema()->getConnection();
+                } else {
+                    throw new ComponentException("Unable to retrieve connection using statement");
+                }
+            } else {
+                throw new ComponentException("Unable to retrieve connection");
+            }
 
-				if ( ($statement instanceof ISelectStatement) || ($statement instanceof IDeleteStatement) ) {
-					$connection = $statement->getFromClause()->getTableReferences()->offsetGet( 0 )->getSchema()->getConnection();
-				} else if ( ($statement instanceof IUpdateStatement) ) {
-					$connection = $statement->getUpdateClause()->getTableReference()->getSchema()->getConnection();
-				} else {
-					throw new ComponentException( "Unable to retrieve connection using statement" );
-				}
-			} else {
-				throw new ComponentException( "Unable to retrieve connection" );
-			}
+            if (is_string($this->expression)) {
+                $expression = $this->expression;
+                $expression = "\"" . $connection->escape($expression) . "\"";
+            } elseif (is_array($this->expression)) {
+                if (empty($this->expression)) {
+                    $expression = '(\'\')';
+                } else {
+                    if (isset($this->expression[0])) {
+                        if (is_int($this->expression[ 0 ]) || is_float($this->expression[ 0 ]) || is_float($this->expression[ 0 ])) {
+                            $expression = "(" . implode(',', $this->expression) . ")";
+                        } elseif (is_string($this->expression[ 0 ])) {
+                            $expression = "('" . implode("','", $this->expression) . "')";
+                        } elseif (is_object($this->expression[ 0 ]) && ( $this->expression[ 0 ] instanceof Stringable)) {
+                            $a = array();
+                            foreach ($this->expression as $v) {
+                                $a[] = (string)$v;
+                            }
 
-			if ( is_string( $this->expression ) ) {
-				$expression = $this->expression;
-				$expression = "\"" . $connection->escape( $expression ) . "\"";
-			} else if ( is_array( $this->expression ) ) {
-				if ( empty( $this->expression ) ) {
-					$expression = '(\'\')';
-				} else {
-					if(isset( $this->expression[0] )){
-						if ( is_int( $this->expression[ 0 ] ) || is_double( $this->expression[ 0 ] ) || is_float( $this->expression[ 0 ] ) ) {
-							$expression = "(" . implode( ',', $this->expression ) . ")";
-						} else if ( is_string( $this->expression[ 0 ] ) ) {
-							$expression = "('" . implode( "','", $this->expression ) . "')";
-						} else if ( is_object( $this->expression[ 0 ] ) && ( $this->expression[ 0 ] instanceof Stringable) ) {
-							$a = array();
-							foreach($this->expression as $v) {
-								$a[] = (string)$v;
-							}
+                            $expression = "('" . serialize($a) . "')";
+                        } else {
+                            throw new \Exception("Condition not implemented");
+                        }
+                    } else { //Associative array
+                        $expression = "('" . serialize($this->expression) . "')";
+                    }
+                }
+            } elseif (is_object($this->expression)) {
+                if (($this->expression instanceof LatLng)) {
+                    $expression = "ST_GeomFromText('POINT({$this->expression->getLat()} {$this->expression->getLng()})')";
+                } else {
+                    $expression = "'" . (string) $this->expression . "'";
+                }
+            } else {
+                throw new IllegalStateException("Expression is not a string, object nor an array");
+            }
+        } catch (\Exception $e) {
+            Application::getInstance()->respond($e);
+        }
 
-							$expression = "('" . serialize( $a ) . "')";
-						} else {
-							throw new \Exception( "Condition not implemented" );
-						}
-					} else { //Associative array
-						$expression = "('" . serialize( $this->expression ) . "')";
-					}
-					
-				}
-			} else if ( is_object( $this->expression ) ) {
-				if ( ($this->expression instanceof LatLng) ) {
-					$expression = "ST_GeomFromText('POINT({$this->expression->getLat()} {$this->expression->getLng()})')";
-				} else {
-					$expression = "'" . ( string ) $this->expression . "'";
-				}
-			} else {
-				throw new IllegalStateException( "Expression is not a string, object nor an array" );
-			}
-		} catch ( \Exception $e ) {
-			Application::getInstance()->respond( $e );
-		}
-
-		return $expression;
-	}
-}<?php
+        return $expression;
+    }
+}
+<?php
 
 namespace Wolfgang\SQL\Expression;
 
@@ -12315,193 +12316,199 @@ use Wolfgang\StringObject;
  * @author Ramone Burrell <ramone@ramoneburrell.com>
  * @since Version 1.0.0
  */
-abstract class Expression extends SQLComponent implements IExpression {
-	
-	/**
-	 *
-	 * @var IClause
-	 */
-	protected $clause;
-	
-	/**
-	 *
-	 * @var string|int|array|double|DateTime
-	 */
-	protected $expression;
-	
-	/**
-	 *
-	 * @var IExpression
-	 */
-	protected $parent;
-	
-	/**
-	 *
-	 * @param IClause $clause
-	 * @param string|int|array|double|DateTime $expression
-	 */
-	protected function __construct ( IClause $clause, $expression = null ) {
-		$this->setClause( $clause );
-		
-		if ( $expression !== null ) {
-			$this->setExpression( $expression );
-		}
-		
-		parent::__construct();
-	}
-	
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Component::init()
-	 */
-	protected function init ( ) {
-		parent::init();
-	}
-	
-	/**
-	 *
-	 * @param \Wolfgang\Interfaces\SQL\Clause\IClause $clause
-	 */
-	private function setClause ( IClause $clause ) {
-		$this->clause = $clause;
-	}
-	
-	/**
-	 *
-	 * {@inheritdoc}
-	 *
-	 * @see \Wolfgang\Interfaces\SQL\Expression\IExpression::getClause()
-	 */
-	public function getClause ( ): IClause {
-		return $this->clause;
-	}
-	
-	/**
-	 *
-	 * @access protected
-	 * @param string|int|array|double|DateTime $expression
-	 * @throws IllegalArgumentException
-	 */
-	protected function setExpression ( $expression ) {
-		if ( $expression === null ) {
-			throw new IllegalArgumentException( 'Expression must be provided' );
-		}
-		
-		$this->expression = $expression;
-	}
-	
-	/**
-	 *
-	 * @param string|int|array|double|DateTime $expression
-	 * @return IExpression
-	 */
-	public static function create ( IClause $clause, $expression ): IExpression {
-		if ( is_int( $expression ) || is_double( $expression ) || is_float( $expression ) ) {
-			return new NumericExpression( $clause, $expression );
-		} else if ( ($expression instanceof DateTime) || ($expression === "CURRENT_TIMESTAMP") ) {
-			return new DateTimeExpression( $clause, $expression );
-		} else if ( is_object( $expression ) || is_array( $expression ) ) {
-			return new StringExpression( $clause, $expression );
-		} else if ( is_bool( $expression ) ) {
-			return new BooleanExpression( $clause, $expression );
-		} else if ( $expression === null ) {
-			return new BooleanExpression( $clause, $expression );
-		} else if ( is_string( $expression ) || ($expression instanceof StringObject)) {
-			if ( empty( $expression ) ) {
-				return new CharacterExpression( $clause, $expression );
-			} else if ( preg_match( "/^[\s]+$/", $expression ) ) { //Expression is a string of one or more space characters
-				if ( strlen( $expression ) == 1 ) {
-					return new CharacterExpression( $clause, $expression );
-				} else {
-					return new StringExpression( $clause, $expression );
-				}
-			} else if ( preg_match( "/^([\w]+)([\s]*)?\((.*)\)([\s]+)?$/i", $expression ) ) {
-				return new FunctionExpression( $clause, $expression );
-			} else if ( !($expression instanceof StringObject) && preg_match( "/^([a-z_]+\.[a-z_]+)$/", $expression, $matches ) ) { //We're seeing if the expression is one of a qualified column (looking for '.' in the expression)
-				$column_parts = explode( '.', $matches[ 0 ] );
-				
-				if ( ($clause instanceof IDeleteClause) ) {
-					$schema = $clause->getStatement()->getFromClause()->getTableReferences()->offsetGet( 0 )->getSchema();
-				} else if ( ($clause instanceof IFromClause) ) {
-					$schema = $clause->getTableReferences()->offsetGet( 0 )->getSchema();
-				} else if ( ($clause instanceof IInsertClause) ) {
-					$schema = $clause->getTableReference()->getSchema();
-				} else if ( ($clause instanceof ISelectClause) ) {
-					throw new ComponentException( "Unable to retrieve schema from select clause" );
-				} else if ( ($clause instanceof IUpdateClause) ) {
-					$schema = $clause->getTableReference()->getSchema();
-				} else if ( ($clause instanceof IWhereClause) ) {
-					$statement = $clause->getStatement();
-					
-					if ( ($statement instanceof ISelectStatement) ) {
-						$schema = $statement->getFromClause()->getTableReferences()->offsetGet( 0 )->getSchema();
-					} else if ( ($statement instanceof IUpdateStatement) ) {
-						$schema = $statement->getUpdateClause()->getTableReference()->getSchema();
-					} else {
-						throw new ComponentException( "Unable to retrieve schema using statement" );
-					}
-				} else {
-					throw new ComponentException( "Unable to retrieve schema" );
-				}
-				
-				try {
-					if ( empty( $column_parts[ 0 ] ) ) {
-						throw new InvalidStateException( "Column part at index 0 is empty" );
-					}
-					
-					$table = $schema->getTable( $column_parts[ 0 ] );
-					
-					if ( ! ($table->isColumn( $column_parts[ 1 ] )) ) {
-						return new StringExpression( $clause, $expression );
-					}
-				} catch ( TableNotExistException $e ) {
-					return new StringExpression( $clause, $expression );
-				}
-				
-				return new ColumnExpression( $clause, $expression );
-			}
-			
-			if ( ($clause instanceof IWhereClause) ) {
-				$statement = $clause->getStatement();
-				
-				if ( ($statement instanceof ISelectStatement) ) {
-					$table_reference = $statement->getFromClause()->getTableReferences()->offsetGet( 0 );
-				} else if ( ($statement instanceof IUpdateStatement) ) {
-					$table_reference = $statement->getUpdateClause()->getTableReference();
-				} else if ( ($statement instanceof IDeleteStatement) ) {
-					$table_reference = $statement->getFromClause()->getTableReferences()->offsetGet( 0 );
-				} else {
-					throw new InvalidStateException( "Could not find reference by statement" );
-				}
-				
-				if ( ! $table_reference->isColumn( $expression ) ) {
-					if ( strlen( $expression ) == 1 ) {
-						return new CharacterExpression( $clause, $expression );
-					} else {
-						return new StringExpression( $clause, $expression );
-					}
-				}
-			} else if ( ($clause instanceof IInsertClause) || ($clause instanceof IUpdateClause) ) {
-				if ( ! $clause->getTableReference()->isColumn( $expression ) ) {
-					if ( strlen( $expression ) == 0 || strlen( $expression ) == 1 ) {
-						return new CharacterExpression( $clause, $expression );
-					} else {
-						return new StringExpression( $clause, $expression );
-					}
-				}
-			} // else {
-			  // This is a name of a field on the first joined table from the from clause of the
-			  // statement. The problme is eventhough the expression matches the name of a column
-			  // it may not be a column expression. How do we know this is a field expression and
-			  // not simple a literal. ex. first_name = 'first_name'. We need some way to
-			  // determine that the second 'first_name' is not a column expression eventhough
-			  // there is a column on the table called first_name. Maybe pass in an expression as
-			  // literal (new class/object) from the method that calls this one?
-			return new ColumnExpression( $clause, $expression );
-			// }
-		}
-	}
+abstract class Expression extends SQLComponent implements IExpression
+{
+    /**
+     *
+     * @var IClause
+     */
+    protected $clause;
+
+    /**
+     *
+     * @var string|int|array|double|DateTime
+     */
+    protected $expression;
+
+    /**
+     *
+     * @var IExpression
+     */
+    protected $parent;
+
+    /**
+     *
+     * @param IClause $clause
+     * @param string|int|array|double|DateTime $expression
+     */
+    protected function __construct(IClause $clause, $expression = null)
+    {
+        $this->setClause($clause);
+
+        if ($expression !== null) {
+            $this->setExpression($expression);
+        }
+
+        parent::__construct();
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Component::init()
+     */
+    protected function init()
+    {
+        parent::init();
+    }
+
+    /**
+     *
+     * @param \Wolfgang\Interfaces\SQL\Clause\IClause $clause
+     */
+    private function setClause(IClause $clause)
+    {
+        $this->clause = $clause;
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     *
+     * @see \Wolfgang\Interfaces\SQL\Expression\IExpression::getClause()
+     */
+    public function getClause(): IClause
+    {
+        return $this->clause;
+    }
+
+    /**
+     *
+     * @access protected
+     * @param string|int|array|double|DateTime $expression
+     * @throws IllegalArgumentException
+     */
+    protected function setExpression($expression)
+    {
+        if ($expression === null) {
+            throw new IllegalArgumentException('Expression must be provided');
+        }
+
+        $this->expression = $expression;
+    }
+
+    /**
+     *
+     * @param string|int|array|double|DateTime $expression
+     * @return IExpression
+     */
+    public static function create(IClause $clause, $expression): IExpression
+    {
+        if (is_int($expression) || is_float($expression) || is_float($expression)) {
+            return new NumericExpression($clause, $expression);
+        } elseif (($expression instanceof DateTime) || ($expression === "CURRENT_TIMESTAMP")) {
+            return new DateTimeExpression($clause, $expression);
+        } elseif (is_object($expression) || is_array($expression)) {
+            return new StringExpression($clause, $expression);
+        } elseif (is_bool($expression)) {
+            return new BooleanExpression($clause, $expression);
+        } elseif ($expression === null) {
+            return new BooleanExpression($clause, $expression);
+        } elseif (is_string($expression) || ($expression instanceof StringObject)) {
+            if (empty($expression)) {
+                return new CharacterExpression($clause, $expression);
+            } elseif (preg_match("/^[\s]+$/", $expression)) { //Expression is a string of one or more space characters
+                if (strlen($expression) == 1) {
+                    return new CharacterExpression($clause, $expression);
+                } else {
+                    return new StringExpression($clause, $expression);
+                }
+            } elseif (preg_match("/^([\w]+)([\s]*)?\((.*)\)([\s]+)?$/i", $expression)) {
+                return new FunctionExpression($clause, $expression);
+            } elseif (!($expression instanceof StringObject) && preg_match("/^([a-z_]+\.[a-z_]+)$/", $expression, $matches)) { //We're seeing if the expression is one of a qualified column (looking for '.' in the expression)
+                $column_parts = explode('.', $matches[ 0 ]);
+
+                if (($clause instanceof IDeleteClause)) {
+                    $schema = $clause->getStatement()->getFromClause()->getTableReferences()->offsetGet(0)->getSchema();
+                } elseif (($clause instanceof IFromClause)) {
+                    $schema = $clause->getTableReferences()->offsetGet(0)->getSchema();
+                } elseif (($clause instanceof IInsertClause)) {
+                    $schema = $clause->getTableReference()->getSchema();
+                } elseif (($clause instanceof ISelectClause)) {
+                    throw new ComponentException("Unable to retrieve schema from select clause");
+                } elseif (($clause instanceof IUpdateClause)) {
+                    $schema = $clause->getTableReference()->getSchema();
+                } elseif (($clause instanceof IWhereClause)) {
+                    $statement = $clause->getStatement();
+
+                    if (($statement instanceof ISelectStatement)) {
+                        $schema = $statement->getFromClause()->getTableReferences()->offsetGet(0)->getSchema();
+                    } elseif (($statement instanceof IUpdateStatement)) {
+                        $schema = $statement->getUpdateClause()->getTableReference()->getSchema();
+                    } else {
+                        throw new ComponentException("Unable to retrieve schema using statement");
+                    }
+                } else {
+                    throw new ComponentException("Unable to retrieve schema");
+                }
+
+                try {
+                    if (empty($column_parts[ 0 ])) {
+                        throw new InvalidStateException("Column part at index 0 is empty");
+                    }
+
+                    $table = $schema->getTable($column_parts[ 0 ]);
+
+                    if (! ($table->isColumn($column_parts[ 1 ]))) {
+                        return new StringExpression($clause, $expression);
+                    }
+                } catch (TableNotExistException $e) {
+                    return new StringExpression($clause, $expression);
+                }
+
+                return new ColumnExpression($clause, $expression);
+            }
+
+            if (($clause instanceof IWhereClause)) {
+                $statement = $clause->getStatement();
+
+                if (($statement instanceof ISelectStatement)) {
+                    $table_reference = $statement->getFromClause()->getTableReferences()->offsetGet(0);
+                } elseif (($statement instanceof IUpdateStatement)) {
+                    $table_reference = $statement->getUpdateClause()->getTableReference();
+                } elseif (($statement instanceof IDeleteStatement)) {
+                    $table_reference = $statement->getFromClause()->getTableReferences()->offsetGet(0);
+                } else {
+                    throw new InvalidStateException("Could not find reference by statement");
+                }
+
+                if (! $table_reference->isColumn($expression)) {
+                    if (strlen($expression) == 1) {
+                        return new CharacterExpression($clause, $expression);
+                    } else {
+                        return new StringExpression($clause, $expression);
+                    }
+                }
+            } elseif (($clause instanceof IInsertClause) || ($clause instanceof IUpdateClause)) {
+                if (! $clause->getTableReference()->isColumn($expression)) {
+                    if (strlen($expression) == 0 || strlen($expression) == 1) {
+                        return new CharacterExpression($clause, $expression);
+                    } else {
+                        return new StringExpression($clause, $expression);
+                    }
+                }
+            } // else {
+              // This is a name of a field on the first joined table from the from clause of the
+              // statement. The problme is eventhough the expression matches the name of a column
+              // it may not be a column expression. How do we know this is a field expression and
+              // not simple a literal. ex. first_name = 'first_name'. We need some way to
+              // determine that the second 'first_name' is not a column expression eventhough
+              // there is a column on the table called first_name. Maybe pass in an expression as
+              // literal (new class/object) from the method that calls this one?
+            return new ColumnExpression($clause, $expression);
+            // }
+        }
+    }
 }
 <?php
 
@@ -19755,7 +19762,12 @@ final class CLICommand extends Command {
 
 namespace Wolfgang\Util;
 
-use Wolfgang\Exceptions\Exception;
+use Exception;
+
+//
+use GeoIp2\Database\Reader;
+use GeoIp2\Model\City;
+use GeoIp2\Model\Country;
 
 /**
  *
@@ -19763,46 +19775,89 @@ use Wolfgang\Exceptions\Exception;
  * @since Version 1.0.0
  */
 final class GeoIP extends Component {
+	private static string $city_db = '/usr/local/share/GeoIP/GeoLite2-City.mmdb';
+	private static string $country_db = '/usr/local/share/GeoIP/GeoLite2-Country.mmdb';
+
+	private static Reader $city_reader;
+	private static Reader $country_reader;
 	
-	public function __construct ( ) {
-		parent::__construct();
-	}
-	
-	/*
-	 * geoip_asnum_by_name ‚Äî Get the Autonomous System Numbers (ASN) geoip_continent_code_by_name ‚Äî
-	 * Get the two letter continent code geoip_country_code_by_name ‚Äî Get the two letter country
-	 * code geoip_country_code3_by_name ‚Äî Get the three letter country code
+	/**
+	 * Gets the country name by a provided IP address
+	 * 
+	 * @param string $ip_address
+	 * @return string|null
 	 */
-	public static function getCountryName ( $hostname ) {
-		self::validateHostname( $hostname );
+	public static function getCountryName(string $ip_address): ?string {
+		self::validateIpAddress($ip_address);
 		
-		return geoip_country_name_by_name( $hostname );
-	}
-	
-	/*
-	 * geoip_database_info ‚Äî Get GeoIP Database information geoip_db_avail ‚Äî Determine if GeoIP
-	 * Database is available geoip_db_filename ‚Äî Returns the filename of the corresponding GeoIP
-	 * Database geoip_db_get_all_info ‚Äî Returns detailed information about all GeoIP database types
-	 * geoip_domain_by_name ‚Äî Get the second level domain name geoip_id_by_name ‚Äî Get the Internet
-	 * connection type geoip_isp_by_name ‚Äî Get the Internet Service Provider (ISP) name
-	 * geoip_netspeedcell_by_name ‚Äî Get the Internet connection speed geoip_org_by_name ‚Äî Get the
-	 * organization name
-	 */
-	public static function getRecordByName ( $hostname ) {
-		self::validateHostname( $hostname );
+		if (empty(self::$country_reader)) {
+			self::$country_reader = new Reader(self::$country_db);
+		}
 		
-		return geoip_record_by_name( $hostname );
+		try {
+			$record = self::$country_reader->country($ip_address);
+			return $record ? $record->country->name : null;
+
+		} catch (Exception $e) {
+			echo $e->getMessage() . PHP_EOL;
+			echo $e->getTraceAsString();
+			return null;
+		}
+	}
+
+	/**
+	 * Gets a country record by a provided IP address
+	 * 
+	 * @param string $ip_address
+	 * @return ?Country
+	 */
+	public static function getCountryRecord(string $ip_address): ?Country {
+		self::validateIpAddress($ip_address);
+
+		if (empty(self::$country_reader)) {
+			self::$country_reader = new Reader(self::$country_db);
+		}
+		
+		try {
+			return self::$country_reader->country($ip_address);
+		} catch (Exception $e) {
+			echo $e->getMessage() . PHP_EOL;
+			echo $e->getTraceAsString();
+			return null;
+		}
 	}
 	
-	/*
-	 * geoip_region_by_name ‚Äî Get the country code and region geoip_region_name_by_code ‚Äî Returns
-	 * the region name for some country and region code combo geoip_setup_custom_directory ‚Äî Set a
-	 * custom directory for the GeoIP database. geoip_time_zone_by_country_and_region ‚Äî Returns the
-	 * time zone for some country and region code combo
+	/**
+	 * Gets a city record by a provided IP address
+	 * 
+	 * @param string $ip_address
+	 * @return ?City
 	 */
-	private static function validateHostname ( string $hostname ) {
-		if ( preg_match( "/^(192\.168|127\.)/", $hostname ) ) {
-			throw new Exception( "Invalid ip address '{$hostname}'" );
+	public static function getCityRecord(string $ip_address): ?City {
+		self::validateIpAddress($ip_address);
+
+		if (empty(self::$city_reader)) {
+			self::$city_reader = new Reader(self::$city_db);
+		}
+		
+		try {
+			return self::$city_reader->city($ip_address);
+		} catch (Exception $e) {
+			echo $e->getMessage() . PHP_EOL;
+			echo $e->getTraceAsString();
+			return null;
+		}
+	}
+	
+	/**
+	 * 
+	 * @param string $ip_address
+	 * @throws Exception
+	 * @return void
+	 */
+	private static function validateIpAddress (string $ip_address) {
+		if (preg_match( "/^(192\.168|127\.)/", $ip_address)) {
+			throw new Exception( "Invalid IP address '{$ip_address}'" );
 		}
 	}
 }
@@ -23413,514 +23468,522 @@ use Wolfgang\Exceptions\InvalidArgumentException;
  * @uses Wolfgang\Interfaces\ISingleton
  * @since Version 1.0.0
  */
-final class Context extends Component implements IContext , ISingleton {
-	use TSingleton;
+final class Context extends Component implements IContext, ISingleton
+{
+    use TSingleton;
 
-	/**
-	 *
-	 * @var string
-	 */
-	private $environment;
-	
-	/**
-	 * 
-	 * @var Uri
-	 */
-	
-	private Uri $request_uri;
-	
-	/**
-	 * 
-	 * @var string
-	 */
-	private string $domain;
+    /**
+     *
+     * @var string
+     */
+    private $environment;
 
-	/**
-	 *
-	 * @var ISkin
-	 */
-	private $skin;
+    /**
+     *
+     * @var Uri
+     */
 
+    private Uri $request_uri;
 
-	/**
-	 * @var string
-	 */
-	private $application;
-	
-	/**
-	 * 
-	 * @var string
-	 */
-	private $version;
+    /**
+     *
+     * @var string
+     */
+    private string $domain;
 
-	/**
-	 *
-	 * @var string
-	 */
-	private $controller;
-
-	/**
-	 *
-	 * @var string
-	 */
-	private $action;
-
-	/**
-	 *
-	 * @var string
-	 */
-	private $id_matched;
-
-	/**
-	 *
-	 * @var int|null
-	 */
-	private int|null $cli_skin_id = null;
-	
-	/**
-	 * @var array
-	 */
-	private $cli_options = array();
-
-	/**
-	 * @var array
-	 */
-	private $sites = array();
-	
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Component::init()
-	 */
-	protected function init ( ) {
-		parent::init();
-        
-		if (!defined('SITES_FILE_PATH')) {
-		    throw new Exception("'SITES_FILE_PATH' constant not defined.");
-		}
-		
-		$sitesFilepath = SITES_FILE_PATH;
-
-		if(!file_exists($sitesFilepath)){
-			throw new InvalidStateException("Sites file '{$sitesFilepath}' does not exist. Please create it.");
-		}
-
-		$sites = include $sitesFilepath;
-		
-		if (!is_array($sites)) {
-		    throw new InvalidStateException("Sites file '{$sitesFilepath}' does not return an array.");
-		}
-		
-		foreach($sites as $site){
-	        $this->sites[$site['id']] = new Skin($site);
-	        if (strtolower($site['name']) == 'cli') {
-	            $this->cli_skin_id = $site['id'];
-	        }
-		}
-		
-		
-		if ( PHP_SAPI == IContext::PHP_SAPI_APACHE2_HANDLER ) {
-		    $domain = strtok($_SERVER['HTTP_HOST'], ':');
-			$uri = new Uri( isset( $_SERVER[ 'REDIRECT_URL' ] ) ? $_SERVER[ 'REDIRECT_URL' ] : $_SERVER[ 'REQUEST_URI' ] );
-			
-			$this->setRequestUri($uri);
-			$this->setDomain($domain);
-			
-			$request_uri_parts = array_values( array_filter( explode( '/', $uri->getPath() ) ) );
-			$versions = ["v1", "v2", "v3", "v4", "v5"];
-			
-			$versionIdx = array_find_key($versions, function($version) use($request_uri_parts){
-			    return in_array($version, $request_uri_parts);
-			});
-		
-			if ($versionIdx !== null) {
-			    $version = $request_uri_parts[$versionIdx];
-			    unset($request_uri_parts[$versionIdx]);
-			    $request_uri_parts = array_values($request_uri_parts);
-			    $this->setVersion($version);
-			}
-
-			$site = $this->getSite();
-			$this->setApplication($site->getName());
-			
-
-			//Redirect rules will sometimes set controller and and action in query string
-			if(isset($_GET['c'], $_GET['a'])) {
-				$this->setController( $_GET['c'] );
-				$this->setAction( $_GET['a'] );
-
-			} else {
-				if ( empty( $request_uri_parts[ 0 ] ) ) {
-					$this->setController( 'index' );
-				} else {
-					$this->setController( $request_uri_parts[ 0 ] );
-				}
-	
-				if ( empty( $request_uri_parts[ 1 ] ) ) {
-					$this->setAction( 'index' );
-				} else {
-					$this->setAction( $request_uri_parts[ 1 ] );
-				}
-	
-				if ( ! empty( $request_uri_parts[ 2 ] ) ) {
-					$this->setIdMatched( $request_uri_parts[ 2 ] );
-				}
-			}
-		} else if ( PHP_SAPI ==  IContext::PHP_SAPI_CLI) {
-			$shortopts = "A:c:a:";
-			$longopts = [
-					"application:",
-					"controller:",
-					"action:",
-					"id:",
-					"firstname:",
-					"lastname:",
-					"email:",
-					"phone:",
-					"user_phone:",
-					"user_email:",
-					"password:",
-					"url:",
-					"status_id:",
-					"timezone_id:",
-					"type_id:",
-					"bucket:",
-					"stripe-live-secret-key:",
-			        "site:",
-					"lang:",
-					"write:",
-			];
-
-			$options = getopt( $shortopts, $longopts );
-
-			if($options){
-				$this->cli_options = $options;
-
-				if(isset($this->cli_options['A'])){
-					$this->setApplication($this->cli_options['A']);
-				} else if (isset($this->cli_options['application'])) {
-					$this->setApplication($this->cli_options['application']);
-				} else {
-					throw new IllegalArgumentException("Application not provided");
-				}
-
-				if(isset($this->cli_options['c'])){
-					$this->setController($this->cli_options['c']);
-				} else if (isset($this->cli_options['controller'])) {
-					$this->setController($this->cli_options['controller']);
-				} else {
-					throw new IllegalArgumentException("Controller not provided");
-				}
-
-				if(isset($this->cli_options['a'])){
-					$this->setAction($this->cli_options['a']);
-				} else if (isset($this->cli_options['action'])) {
-					$this->setAction($this->cli_options['action']);
-				} else {
-					throw new IllegalArgumentException("Action not provided");
-				}
-			}
-		}
-	}
-
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Application\IContext::getEnvironment()
-	 */
-	public function getEnvironment ( ): string {
-		if ( ! $this->environment ) {
-			$this->environment = getenv( 'APPLICATION_ENV' );
-		}
-
-		return $this->environment;
-	}
-
-	/**
-	 * @deprecated
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Application\IContext::getSkin()
-	 */
-	public function getSkin ( ): ISkin {
-		return $this->getSite();
-	}
-	
-	public function getSites():array {
-	   return $this->sites;    
-	}
-	
-	public function getSite():ISkin {
-	    if ( !isset($this->skin) ) {
-	        if ( PHP_SAPI == IContext::PHP_SAPI_CLI ) {
-	            $this->skin = $this->getSkinById($this->getCliSkinId());
-	        } else {
-	            $domain = $this->getDomain();
-	            
-	            foreach($this->sites as $site){
-	                if($site->isCli()){
-	                    continue;
-	                }
-
-					$skinDomainDomainName = $site->getSkinDomain()->getDomain();
-					$skinDomainApiDomainName = $site->getSkinDomain()->getApiDomain();
-
-					foreach([$skinDomainDomainName, $skinDomainApiDomainName] as $sddn){
-						if($sddn == $domain) {
-							$this->skin = $site;
-							break;
-						}
-					}
-	            }
-	            
-	            if(!$this->skin) {
-	                throw new Exception( "Unable to determine skin with domain {$domain}. " );
-	            }
-	        }
-	    }
-	    
-	    return $this->skin;
-	}
-	
-	public function getSiteByName(string $name):?ISkin {
-	    if (!$name) {
-	        throw new InvalidArgumentException("Site name not provided");
-	    }
-	    
-	    foreach ($this->sites as $site) {
-	        if ($site->getName() == $name) {
-	            return $site;
-	        }
-	    }
-	    
-	    return null;
-	}
-
-	public function getSiteById(int $id):?ISkin {
-	    if (!$id) {
-	        throw new InvalidArgumentException("Site ID not provided");
-	    }
-	    
-	    foreach ($this->sites as $site) {
-	        if ($site->getId() == $id) {
-	            return $site;
-	        }
-	    }
-	    
-	    return null;
-	}
-	
-	/**
-	 * Sets the domain for this context
-	 * 
-	 * @param string $domain
-	 */
-	private function setDomain(string $domain):void {
-	    $this->domain = $domain;
-	}
-	
-	/**
-	 * Gets the domain for this context
-	 * @return string
-	 */
-	public function getDomain():string {
-	    return $this->domain;
-	}
+    /**
+     *
+     * @var ISkin
+     */
+    private $skin;
 
 
-	/**
-	 * 
-	 * Determines if the current domain is the API domain
-	 * 
-	 * @return bool true if the current domain is the API domain, false otherwise
-	 */
-	public function isApiDomain():bool {
-		return $this->getDomain() == $this->getSite()->getSkinDomain()->getApiDomain();
-	}
-	
-	/**
-	 * Sets the requst URI for this context
-	 * 
-	 * @param Uri $uri
-	 */
-	private function setRequestUri(Uri $uri):void {
-	    $this->request_uri = $uri;
-	}
-	
-	/**
-	 * Gets the request URI for this context
-	 * 
-	 * @return Uri
-	 */
-	public function getRequestUri():Uri {
-	    return $this->request_uri;
-	}
-	
-	/**
-	 * Gets the id of the CLI site
-	 * 
-	 * @return int|null
-	 */
-	private function getCliSkinId():int|null {
-	    return $this->cli_skin_id;
-	}
+    /**
+     * @var string
+     */
+    private $application;
 
-	/**
-	 * @param int $id
-	 * @throws InvalidStateException
-	 * @return Skin
-	 */
-	public function getSkinById(int $id):Skin{
-		if(isset($this->sites[$id])) {
-		    return $this->sites[$id];
-		}
+    /**
+     *
+     * @var string
+     */
+    private $version;
 
-        throw new InvalidStateException("Site with id '{$id}' not found");	
-	}
+    /**
+     *
+     * @var string
+     */
+    private $controller;
 
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Application\IContext::isDevelopment()
-	 */
-	public function isDevelopment(): bool {
-		return getenv( 'APPLICATION_ENV' ) === IContext::ENVIRONMENT_DEVELOPMENT;
-	}
+    /**
+     *
+     * @var string
+     */
+    private $action;
 
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Application\IContext::isProduction()
-	 */
-	public function isProduction ( ): bool {
-		return getenv( 'APPLICATION_ENV' ) === IContext::ENVIRONMENT_PRODUCTION;
-	}
+    /**
+     *
+     * @var string
+     */
+    private $id_matched;
 
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Application\IContext::isMobile()
-	 */
-	public function isMobile ( ): bool {
-		return false;
-	}
+    /**
+     *
+     * @var int|null
+     */
+    private int|null $cli_skin_id = null;
 
-	/**
-	 * @param string $application
-	 */
-	private function setApplication(string $application) {
-		$this->application = $application;
-	}
+    /**
+     * @var array
+     */
+    private $cli_options = array();
 
-	public function getApplication():string {
-		return $this->application;
-	}
+    /**
+     * @var array
+     */
+    private $sites = array();
 
-	/**
-	 * Sets the version of the request / controller call
-	 * 
-	 * @param string $version
-	 * @return void
-	 */
-	private function setVersion(string $version):void {
-	    $this->version = strtoupper($version);
-	}
-	
-	/**
-	 * Gets the version of the request / controller call
-	 * 
-	 * @return string|null
-	 */
-	public function getVersion():?string {
-	    return $this->version;
-	}
-	
-	/**
-	 *
-	 * @param string $controller
-	 */
-	private function setController ( string $controller ) {
-		$this->controller = strtolower($controller);
-	}
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Component::init()
+     */
+    protected function init()
+    {
+        parent::init();
 
-	/**
-	 *
-	 * @return string|null
-	 */
-	public function getController ( ): ?string {
-		return $this->controller;
-	}
+        if (!defined('SITES_FILE_PATH')) {
+            throw new Exception("'SITES_FILE_PATH' constant not defined.");
+        }
 
-	/**
-	 *
-	 * @deprecated
-	 * @return string|null
-	 */
-	public function getControllerName ( ): ?string {
-		return $this->controller;
-	}
+        $sitesFilepath = SITES_FILE_PATH;
 
-	/**
-	 *
-	 * @param string $action
-	 */
-	private function setAction ( string $action ) {
-		$this->action = $action;
-	}
+        if (!file_exists($sitesFilepath)) {
+            throw new InvalidStateException("Sites file '{$sitesFilepath}' does not exist. Please create it.");
+        }
 
-	/**
-	 *
-	 * @return string|null
-	 */
-	public function getAction ( ): ?string {
-		return $this->action;
-	}
+        $sites = include $sitesFilepath;
 
-	/**
-	 *
-	 * @param string $id_matched
-	 */
-	private function setIdMatched ( string $id_matched ) {
-		$this->id_matched = $id_matched;
-	}
+        if (!is_array($sites)) {
+            throw new InvalidStateException("Sites file '{$sitesFilepath}' does not return an array.");
+        }
 
-	/**
-	 * Gets the id match in the URL path of the request
-	 *
-	 * @return string|null The id matched in the URL of the request, null if it was not matched
-	 */
-	public function getIdMatched ( ): ?string {
-		return $this->id_matched;
-	}
+        foreach ($sites as $site) {
+            $this->sites[$site['id']] = new Skin($site);
+            if (strtolower($site['name']) == 'cli') {
+                $this->cli_skin_id = $site['id'];
+            }
+        }
 
-	/**
-	 * @return array
-	 */
-	public function getCliOptions():array {
-		return $this->cli_options;
-	}
 
-	/**
-	 * @return bool
-	 */
-	public function isCli(): bool {
-		return  PHP_SAPI ==  IContext::PHP_SAPI_CLI;
-	}
+        if (PHP_SAPI == IContext::PHP_SAPI_APACHE2_HANDLER) {
+            $domain = strtok($_SERVER['HTTP_HOST'], ':');
+            $uri = new Uri(isset($_SERVER[ 'REDIRECT_URL' ]) ? $_SERVER[ 'REDIRECT_URL' ] : $_SERVER[ 'REQUEST_URI' ]);
 
-	/**
-	 * @return bool
-	 */
-	public function isCron(): bool {
-		if(!$this->isCli()){
-			return false;
-		}
+            $this->setRequestUri($uri);
+            $this->setDomain($domain);
 
-		if( isset( $_SERVER['TERM'] ) ) {
-			return false;
-		}
+            $request_uri_parts = array_values(array_filter(explode('/', $uri->getPath())));
+            $versions = ["v1", "v2", "v3", "v4", "v5"];
 
-		return true;
-	}
-}<?php
+            $versionIdx = array_find_key($versions, function ($version) use ($request_uri_parts) {
+                return in_array($version, $request_uri_parts);
+            });
+
+            if ($versionIdx !== null) {
+                $version = $request_uri_parts[$versionIdx];
+                unset($request_uri_parts[$versionIdx]);
+                $request_uri_parts = array_values($request_uri_parts);
+                $this->setVersion($version);
+            }
+
+            $site = $this->getSite();
+            $this->setApplication($site->getName());
+
+
+            //Redirect rules will sometimes set controller and and action in query string
+            if (isset($_GET['c'], $_GET['a'])) {
+                $this->setController($_GET['c']);
+                $this->setAction($_GET['a']);
+            } else {
+                if (empty($request_uri_parts[ 0 ])) {
+                    $this->setController('index');
+                } else {
+                    $this->setController($request_uri_parts[ 0 ]);
+                }
+
+                if (empty($request_uri_parts[ 1 ])) {
+                    $this->setAction('index');
+                } else {
+                    $this->setAction($request_uri_parts[ 1 ]);
+                }
+
+                if (! empty($request_uri_parts[ 2 ])) {
+                    $this->setIdMatched($request_uri_parts[ 2 ]);
+                }
+            }
+        } elseif (PHP_SAPI ==  IContext::PHP_SAPI_CLI) {
+            $options = getopt(WOLFGANG_CLI_SHORT_OPTS, WOLFGANG_CLI_LONG_OPTS);
+
+            if ($options) {
+                $this->cli_options = $options;
+
+                if (isset($this->cli_options['A'])) {
+                    $this->setApplication($this->cli_options['A']);
+                } elseif (isset($this->cli_options['application'])) {
+                    $this->setApplication($this->cli_options['application']);
+                } else {
+                    throw new IllegalArgumentException("Application not provided");
+                }
+
+                if (isset($this->cli_options['c'])) {
+                    $this->setController($this->cli_options['c']);
+                } elseif (isset($this->cli_options['controller'])) {
+                    $this->setController($this->cli_options['controller']);
+                } else {
+                    throw new IllegalArgumentException("Controller not provided");
+                }
+
+                if (isset($this->cli_options['a'])) {
+                    $this->setAction($this->cli_options['a']);
+                } elseif (isset($this->cli_options['action'])) {
+                    $this->setAction($this->cli_options['action']);
+                } else {
+                    throw new IllegalArgumentException("Action not provided");
+                }
+            }
+        }
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Application\IContext::getEnvironment()
+     */
+    public function getEnvironment(): string
+    {
+        if (! $this->environment) {
+            $this->environment = getenv('APPLICATION_ENV');
+        }
+
+        return $this->environment;
+    }
+
+    /**
+     * @deprecated
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Application\IContext::getSkin()
+     */
+    public function getSkin(): ISkin
+    {
+        return $this->getSite();
+    }
+
+    public function getSites(): array
+    {
+        return $this->sites;
+    }
+
+    public function getSite(): ISkin
+    {
+        if (!isset($this->skin)) {
+            if (PHP_SAPI == IContext::PHP_SAPI_CLI) {
+                $this->skin = $this->getSkinById($this->getCliSkinId());
+            } else {
+                $domain = $this->getDomain();
+
+                foreach ($this->sites as $site) {
+                    if ($site->isCli()) {
+                        continue;
+                    }
+
+                    $skinDomainDomainName = $site->getSkinDomain()->getDomain();
+                    $skinDomainApiDomainName = $site->getSkinDomain()->getApiDomain();
+
+                    foreach ([$skinDomainDomainName, $skinDomainApiDomainName] as $sddn) {
+                        if ($sddn == $domain) {
+                            $this->skin = $site;
+                            break;
+                        }
+                    }
+                }
+
+                if (!$this->skin) {
+                    throw new Exception("Unable to determine skin with domain {$domain}. ");
+                }
+            }
+        }
+
+        return $this->skin;
+    }
+
+    public function getSiteByName(string $name): ?ISkin
+    {
+        if (!$name) {
+            throw new InvalidArgumentException("Site name not provided");
+        }
+
+        foreach ($this->sites as $site) {
+            if ($site->getName() == $name) {
+                return $site;
+            }
+        }
+
+        return null;
+    }
+
+    public function getSiteById(int $id): ?ISkin
+    {
+        if (!$id) {
+            throw new InvalidArgumentException("Site ID not provided");
+        }
+
+        foreach ($this->sites as $site) {
+            if ($site->getId() == $id) {
+                return $site;
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * Sets the domain for this context
+     *
+     * @param string $domain
+     */
+    private function setDomain(string $domain): void
+    {
+        $this->domain = $domain;
+    }
+
+    /**
+     * Gets the domain for this context
+     * @return string
+     */
+    public function getDomain(): string
+    {
+        return $this->domain;
+    }
+
+
+    /**
+     *
+     * Determines if the current domain is the API domain
+     *
+     * @return bool true if the current domain is the API domain, false otherwise
+     */
+    public function isApiDomain(): bool
+    {
+        return $this->getDomain() == $this->getSite()->getSkinDomain()->getApiDomain();
+    }
+
+    /**
+     * Sets the requst URI for this context
+     *
+     * @param Uri $uri
+     */
+    private function setRequestUri(Uri $uri): void
+    {
+        $this->request_uri = $uri;
+    }
+
+    /**
+     * Gets the request URI for this context
+     *
+     * @return Uri
+     */
+    public function getRequestUri(): Uri
+    {
+        return $this->request_uri;
+    }
+
+    /**
+     * Gets the id of the CLI site
+     *
+     * @return int|null
+     */
+    private function getCliSkinId(): int|null
+    {
+        return $this->cli_skin_id;
+    }
+
+    /**
+     * @param int $id
+     * @throws InvalidStateException
+     * @return Skin
+     */
+    public function getSkinById(int $id): Skin
+    {
+        if (isset($this->sites[$id])) {
+            return $this->sites[$id];
+        }
+
+        throw new InvalidStateException("Site with id '{$id}' not found");
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Application\IContext::isDevelopment()
+     */
+    public function isDevelopment(): bool
+    {
+        return getenv('APPLICATION_ENV') === IContext::ENVIRONMENT_DEVELOPMENT;
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Application\IContext::isProduction()
+     */
+    public function isProduction(): bool
+    {
+        return getenv('APPLICATION_ENV') === IContext::ENVIRONMENT_PRODUCTION;
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Application\IContext::isMobile()
+     */
+    public function isMobile(): bool
+    {
+        return false;
+    }
+
+    /**
+     * @param string $application
+     */
+    private function setApplication(string $application)
+    {
+        $this->application = $application;
+    }
+
+    public function getApplication(): string
+    {
+        return $this->application;
+    }
+
+    /**
+     * Sets the version of the request / controller call
+     *
+     * @param string $version
+     * @return void
+     */
+    private function setVersion(string $version): void
+    {
+        $this->version = strtoupper($version);
+    }
+
+    /**
+     * Gets the version of the request / controller call
+     *
+     * @return string|null
+     */
+    public function getVersion(): ?string
+    {
+        return $this->version;
+    }
+
+    /**
+     *
+     * @param string $controller
+     */
+    private function setController(string $controller)
+    {
+        $this->controller = strtolower($controller);
+    }
+
+    /**
+     *
+     * @return string|null
+     */
+    public function getController(): ?string
+    {
+        return $this->controller;
+    }
+
+    /**
+     *
+     * @deprecated
+     * @return string|null
+     */
+    public function getControllerName(): ?string
+    {
+        return $this->controller;
+    }
+
+    /**
+     *
+     * @param string $action
+     */
+    private function setAction(string $action)
+    {
+        $this->action = $action;
+    }
+
+    /**
+     *
+     * @return string|null
+     */
+    public function getAction(): ?string
+    {
+        return $this->action;
+    }
+
+    /**
+     *
+     * @param string $id_matched
+     */
+    private function setIdMatched(string $id_matched)
+    {
+        $this->id_matched = $id_matched;
+    }
+
+    /**
+     * Gets the id match in the URL path of the request
+     *
+     * @return string|null The id matched in the URL of the request, null if it was not matched
+     */
+    public function getIdMatched(): ?string
+    {
+        return $this->id_matched;
+    }
+
+    /**
+     * @return array
+     */
+    public function getCliOptions(): array
+    {
+        return $this->cli_options;
+    }
+
+    /**
+     * @return bool
+     */
+    public function isCli(): bool
+    {
+        return  PHP_SAPI ==  IContext::PHP_SAPI_CLI;
+    }
+
+    /**
+     * @return bool
+     */
+    public function isCron(): bool
+    {
+        if (!$this->isCli()) {
+            return false;
+        }
+
+        if (isset($_SERVER['TERM'])) {
+            return false;
+        }
+
+        return true;
+    }
+}
+<?php
 
 namespace Wolfgang\Application;
 
@@ -27491,6 +27554,9 @@ abstract class Component extends BaseComponent {
 
 namespace Wolfgang\Dispatching;
 
+use ReflectionClass;
+use ReflectionMethod;
+use Wolfgang\Exceptions\Message\HTTP\BadRequest;
 use Wolfgang\Interfaces\IMarshallable;
 use Wolfgang\Interfaces\Application\IApplication;
 use Wolfgang\Interfaces\ISingleton;
@@ -27507,115 +27573,127 @@ use Wolfgang\Traits\TSingleton;
 use Wolfgang\Interfaces\IGraph;
 use Wolfgang\Exceptions\Exception;
 use Wolfgang\Interfaces\Message\IRequest;
+use Wolfgang\Attribute\HTTP\RequestMethod;
+
 /**
  *
  * @author Ramone Burrell <ramone@ramoneburrell.com>
  * @since Version 1.0.0
  */
-final class Dispatcher extends Component implements IDispatcher , ISingleton {
-	use TSingleton;
+final class Dispatcher extends Component implements IDispatcher, ISingleton
+{
+    use TSingleton;
 
-	/**
-	 *
-	 * @var IApplication
-	 */
-	private $application;
+    /**
+     *
+     * @var IApplication
+     */
+    private $application;
 
-	/**
-	 */
-	public function __construct ( ) {
-		parent::__construct();
-	}
+    /**
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Dispatching\IDispatcher::dispatch()
+     */
+    public function dispatch(IRequest $request, IRoute $route): void
+    {
+        $controller = $route->getController();
+        $controller->getAuthenticator()->authenticate($request, $route);
 
-	/**
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Dispatching\IDispatcher::dispatch()
-	 */
-	public function dispatch ( IRequest $request, IRoute $route ): void {
-		$route->getController()->getAuthenticator()->authenticate( $request, $route );
-		
-		if ( $route->methodExists() ) {
-			$context = $this->getApplication()->getContext();
+        if ($route->methodExists()) {
+            $action = $route->getAction();
+            $reflecton_method = new ReflectionMethod($controller, $action);
+            $method_attributes = $reflecton_method->getAttributes('Wolfgang\Attribute\HTTP\RequestMethod');
 
-			$result = $route->getController()->{$route->getAction()}();
+            foreach ($method_attributes as $method_attribute) {
+                $attribute_instance = $method_attribute->newInstance();
 
-			if( $context->isCli() ) {
-				$this->handleCliResult($request, $result);
-			} else {
-				$this->handleHttpResult($request, $result);
-			}
-		}
-	}
+                if ($attribute_instance->getMethod() != $route->getMethod()) {
+                    throw new BadRequest();
+                }
 
-	private function handleHttpResult( $request, mixed $result ){
-		if ( $result ) {
+                break;
+            }
 
-			if ( is_object( $result ) ) {
+            $context = $this->getApplication()->getContext();
+            $result = $route->getController()->{$action}();
 
-				if ( ($result instanceof IMarshallable) ) {
-					if ( ($result instanceof IModel) ) {
-						$result = DataTableMarshaller::recursiveMarshall( $result );
-					} else if ( ($result instanceof IModelList) ) {
-						if ( $request->getHeader( 'HTTP-X-REQUESTED-WITH-DATATABLE' ) ) {
-							$result = DataTableMarshaller::getInstance()->marshall( $result );
-						} else if($request->getHeader( 'Http-X-Requested-For-AutoComplete' )) {
-							$result = AutoCompleteMarshaller::getInstance()->marshall( $result );
-						} else {
-							$result = $result->marshall();
-						}
-					} else if ( ($result instanceof IGraph) ) {
-						$result = $result->marshall();
-					} else {
-						throw new Exception( "Could not interpret dispatch response" );
-					}
-				} else if ( ($result instanceof \JsonSerializable) ) {
-					$result = JSON::encode( $result );
-				} else {
-					throw new IllegalStateException( "Object returned but it does not implement Wolfgang\Interfaces\IMarshallable nor \JsonSerializable" );
-				}
-			} else if ( is_array( $result ) ) {
-				$result = DataTableMarshaller::recursiveMarshall( $result );
-			}
+            if ($context->isCli()) {
+                $this->handleCliResult($request, $result);
+            } else {
+                $this->handleHttpResult($request, $result);
+            }
+        }
+    }
 
-			$this->getApplication()->getResponse()->setData( $result );
-		}
-	}
+    private function handleHttpResult($request, mixed $result)
+    {
+        if ($result) {
+            if (is_object($result)) {
+                if (($result instanceof IMarshallable)) {
+                    if (($result instanceof IModel)) {
+                        $result = DataTableMarshaller::recursiveMarshall($result);
+                    } elseif (($result instanceof IModelList)) {
+                        if ($request->getHeader('HTTP-X-REQUESTED-WITH-DATATABLE')) {
+                            $result = DataTableMarshaller::getInstance()->marshall($result);
+                        } elseif ($request->getHeader('Http-X-Requested-For-AutoComplete')) {
+                            $result = AutoCompleteMarshaller::getInstance()->marshall($result);
+                        } else {
+                            $result = $result->marshall();
+                        }
+                    } elseif (($result instanceof IGraph)) {
+                        $result = $result->marshall();
+                    } else {
+                        throw new Exception("Could not interpret dispatch response");
+                    }
+                } elseif (($result instanceof \JsonSerializable)) {
+                    $result = JSON::encode($result);
+                } else {
+                    throw new IllegalStateException("Object returned but it does not implement Wolfgang\Interfaces\IMarshallable nor \JsonSerializable");
+                }
+            } elseif (is_array($result)) {
+                $result = DataTableMarshaller::recursiveMarshall($result);
+            }
 
-	private function handleCliResult( $request, mixed $result ){
-		if ( $result ) {
+            $this->getApplication()->getResponse()->setData($result);
+        }
+    }
 
-			if( is_object($result) ) {
-				if( !($result instanceof ICliMarshallable)){
-					throw new IllegalStateException( "Object returned but it does not implement Wolfgang\Interfaces\ICliMarshallable" );
-				}
+    private function handleCliResult($request, mixed $result)
+    {
+        if ($result) {
+            if (is_object($result)) {
+                if (!($result instanceof ICliMarshallable)) {
+                    throw new IllegalStateException("Object returned but it does not implement Wolfgang\Interfaces\ICliMarshallable");
+                }
 
-				if ( ($result instanceof IModel) ) {
-					throw new Exception("Not implemented");
-				} else if ( ($result instanceof IModelList) ) {
-					$result->climarshall();
-				}
+                if (($result instanceof IModel)) {
+                    throw new Exception("Not implemented");
+                } elseif (($result instanceof IModelList)) {
+                    $result->climarshall();
+                }
+            } elseif (is_array($result)) {
+                throw new Exception("Not implemented");
+            }
+        }
+    }
 
-			} else if ( is_array( $result ) ) {
-				throw new Exception("Not implemented");
-			}
-		}
-	}
+    /**
+     *
+     * @param IApplication $application
+     */
+    public function setApplication(IApplication $application)
+    {
+        $this->application = $application;
+    }
 
-	/**
-	 *
-	 * @param IApplication $application
-	 */
-	public function setApplication ( IApplication $application ) {
-		$this->application = $application;
-	}
-
-	/**
-	 *
-	 * @return IApplication
-	 */
-	public function getApplication ( ): IApplication {
-		return $this->application;
-	}
+    /**
+     *
+     * @return IApplication
+     */
+    public function getApplication(): IApplication
+    {
+        return $this->application;
+    }
 }
 <?php
 
@@ -27646,134 +27724,131 @@ use Wolfgang\Exceptions\Message\HTTP\NotFoundException;
  * @author Ramone Burrell <ramone@ramoneburrell.com>
  * @since Version 1.0.0
  */
-final class HttpRoute extends Route {
+final class HttpRoute extends Route
+{
+    /**
+     *
+     * @throws NoSuchActionException
+     * @throws RoutingException
+     * @throws NotFoundException
+     * {@inheritDoc}
+     * @see Wolfgang\Routing\Route::init()
+     */
+    protected function init()
+    {
+        parent::init();
 
-	/**
-	 *
-	 * @param IRouter $router
-	 * @param string $method
-	 * @param string $uri
-	 */
-	public function __construct () {
-		parent::__construct( );
-	}
+        $application = Application::getInstance();
+        $context = $application->getContext();
+        $app = $context->getApplication();
+        $version = $context->getVersion();
+        $controller = $context->getController();
+        $action = $context->getAction();
 
-	/**
-	 *
-	 * @throws NoSuchActionException
-	 * @throws RoutingException
-	 * @throws NotFoundException
-	 * {@inheritDoc}
-	 * @see Wolfgang\Routing\Route::init()
-	 */
-	protected function init ( ) {
-		parent::init();
-	
-		$application = Application::getInstance();
-		$context = $application->getContext();
-		$app = $context->getApplication();
-		$version = $context->getVersion();
-		$controller = $context->getController();
-		$action = $context->getAction();
+        $applicationKind = Strings::ucwords($application->getKind());
+        $request = $application->getRequest();
+        $response = $application->getResponse();
 
-		$applicationKind = Strings::ucwords( $application->getKind() );
-		$request = $application->getRequest();
-		$response = $application->getResponse();
+        $class = "Controller\\{$app}\\{$applicationKind}\\$controller";
+        $commonClass = preg_replace("/({$app})/", "Common", $class, 1);
 
-		$class = "Controller\\{$app}\\{$applicationKind}\\$controller";
-		$commonClass = preg_replace( "/({$app})/", "Common", $class, 1 );
-		
-		try {
-			$creator = new \ReflectionClass( $class );
-			$controllerInstance = $creator->newInstanceArgs( [ 
-					$request,
-					$response
-			] );
+        try {
+            $creator = new \ReflectionClass($class);
+            $controllerInstance = $creator->newInstanceArgs([
+                    $request,
+                    $response
+            ]);
 
-			if ( ! $this->isTabAction( $action ) && ! method_exists( $controllerInstance, $action ) ) {
-				throw new NotFoundException( "Controller '{$class}' has no such action called '{$action}'" );
-			}
-		} catch ( NotFoundException $e1 ) {
-			try {
-				$creator = new \ReflectionClass( $commonClass );
-				$controllerInstance = $creator->newInstanceArgs( [ 
-						$request,
-						$response
-				] );
-			} catch ( \Exception $e ) {
-				throw new NotFoundException( "Common controller class '{$controller}' does not exist.", 0, $e1 );
-			}
-		} catch ( \ReflectionException $e ) {
-			try {
-				$creator = new \ReflectionClass( $commonClass );
+            if (! $this->isTabAction($action) && ! method_exists($controllerInstance, $action)) {
+                throw new NotFoundException("Controller '{$class}' has no such action called '{$action}'");
+            }
+        } catch (NotFoundException $e1) {
+            try {
+                $creator = new \ReflectionClass($commonClass);
+                $controllerInstance = $creator->newInstanceArgs([
+                        $request,
+                        $response
+                ]);
+            } catch (\Exception $e) {
+                throw new NotFoundException("Common controller class '{$controller}' does not exist.", 0, $e1);
+            }
+        } catch (\ReflectionException $e) {
+            try {
+                $creator = new \ReflectionClass($commonClass);
 
-				$controllerInstance = $creator->newInstanceArgs( [ 
-						$request,
-						$response
-				] );
+                $controllerInstance = $creator->newInstanceArgs([
+                        $request,
+                        $response
+                ]);
 
-				if ( ! $this->isTabAction( $action ) && ! method_exists( $controllerInstance, $action ) ) {
-					throw new NotFoundException( "Controller '{$class}' has no such action '{$action}'", 0, $e );
-				}
-			} catch ( \ReflectionException $e1 ) {
-				throw new NotFoundException( $e->getMessage(), 0, $e1 );
-			}
-		}
+                if (! $this->isTabAction($action) && ! method_exists($controllerInstance, $action)) {
+                    throw new NotFoundException("Controller '{$class}' has no such action '{$action}'", 0, $e);
+                }
+            } catch (\ReflectionException $e1) {
+                throw new NotFoundException($e->getMessage(), 0, $e1);
+            }
+        }
 
-		if ( ! $this->isTabAction( $action ) && ! method_exists( $controllerInstance, $action ) ) {
-			throw new NotFoundException( "Controller '{$class}' has no such action '{$action}'" );
-		}
+        if (! $this->isTabAction($action) && ! method_exists($controllerInstance, $action)) {
+            throw new NotFoundException("Controller '{$class}' has no such action '{$action}'");
+        }
 
-		$this->setController( $controllerInstance );
-		$this->setAction( $action );
-	}
+        $this->setController($controllerInstance);
+        $this->setAction($action);
+    }
 
-	/**
-	 *
-	 * @param string $method
-	 */
-	final public function setMethod ( $method ) {
-		$this->method = $method;
-	}
+    /**
+     * Sets the HTTP method of the route
+     *
+     * @param string $method
+     */
+    final public function setMethod($method)
+    {
+        $this->method = $method;
+    }
 
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Routing\IHttpRoute::getMethod()
-	 */
-	public function getMethod ( ): string {
-		return $this->method;
-	}
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Routing\IHttpRoute::getMethod()
+     */
+    public function getMethod(): string
+    {
+        return $this->method;
+    }
 
-	/**
-	 *
-	 * @param IUri $uri
-	 */
-	final public function setUri ( IUri $uri ) {
-		$this->uri = $uri;
-	}
+    /**
+     *
+     * @param IUri $uri
+     */
+    final public function setUri(IUri $uri)
+    {
+        $this->uri = $uri;
+    }
 
-	/**
-	 *
-	 * @return IUri
-	 */
-	public function getUri ( ): IUri {
-		return $this->uri;
-	}
+    /**
+     *
+     * @return IUri
+     */
+    public function getUri(): IUri
+    {
+        return $this->uri;
+    }
 
-	/**
-	 *
-	 * @param string $action
-	 * @return bool
-	 */
-	public function isTabAction ( string $action ): bool {
-		return preg_match( "/(edit_tab_)/", $action ) || preg_match( "/(view_tab_)/", $action );
-	}
+    /**
+     *
+     * @param string $action
+     * @return bool
+     */
+    public function isTabAction(string $action): bool
+    {
+        return preg_match("/(edit_tab_)/", $action) || preg_match("/(view_tab_)/", $action);
+    }
 
-	public function hasTabAction ( ) {
-		return $this->isTabAction( $this->getAction() );
-	}
-
+    public function hasTabAction()
+    {
+        return $this->isTabAction($this->getAction());
+    }
 }
 <?php
 
@@ -27888,69 +27963,71 @@ use Wolfgang\Exceptions\Message\HTTP\BadRequest;
  * @author Ramone Burrell <ramone@ramoneburrell.com>
  * @since Version 1.0.0
  */
-final class HttpRouter extends Router {
-	use TSingleton;
-	
-	/**
-	 */
-	protected function __construct ( ) {
-		parent::__construct();
-	}
-	
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Routing\Router::init()
-	 */
-	protected function init ( ) {
-		parent::init();
-	}
-	
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Routing\Router::route()
-	 */
-	public function route ( IRequest $request ): IRoute {
-		$route = null;
+final class HttpRouter extends Router
+{
+    use TSingleton;
 
-		if( !($request instanceof IHttpRequest) ){
-			throw new InvalidArgumentException("Request must be an instance of Wolfgang\Interfaces\Message\HTTP\IRequest");
-		}
+    /**
+     */
+    protected function __construct()
+    {
+        parent::__construct();
+    }
 
-		$context = Context::getInstance();
-		
-		$requestMethod = $request->getMethod();
-        $requestPath = $request->getUri()->getPath();
-		$site = $context->getSite();
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Routing\Router::init()
+     */
+    protected function init()
+    {
+        parent::init();
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Routing\Router::route()
+     */
+    public function route(IRequest $request): IRoute
+    {
+        $route = null;
+
+        if (!($request instanceof IHttpRequest)) {
+            throw new InvalidArgumentException("Request must be an instance of Wolfgang\Interfaces\Message\HTTP\IRequest");
+        }
+
+        $context = Context::getInstance();
+
+        $request_method = $request->getMethod();
+        $request_path = $request->getUri()->getPath();
+        $site = $context->getSite();
         $routes = $context->isApiDomain() ? $site->getApiDomainRoutes() : $site->getDomainRoutes();
-        
 
-        foreach($routes as $method => $methodRoutes){
-            foreach($methodRoutes as $siteRoute){
-                $type = $siteRoute['type']??Route::ROUTE_TYPE_LITERAL;
-                
-                switch($type){
+        foreach ($routes as $method => $methodRoutes) {
+            foreach ($methodRoutes as $site_route) {
+                $type = $site_route['type'] ?? Route::ROUTE_TYPE_LITERAL;
+
+                switch ($type) {
                     case Route::ROUTE_TYPE_LITERAL:
-                        if ($siteRoute['path'] == $requestPath) {
-                            if($method != $requestMethod){
+                        if ($site_route['path'] == $request_path) {
+                            if ($method != $request_method) {
                                 throw new BadRequest("HTTP method '{$method}' required to access this resource.");
                             }
                         }
                         break;
-                        
-                    case Route::ROUTE_TYPE_REGEX:
-                        $siteRoutePathQuoted = preg_quote($siteRoute['path'], "/");
 
-                        if (preg_match("/({$siteRoutePathQuoted})/", $requestPath)) {
-                            if($method != $requestMethod){
+                    case Route::ROUTE_TYPE_REGEX:
+                        $site_route_path_quoted = preg_quote($site_route['path'], "/");
+
+                        if (preg_match("/({$site_route_path_quoted})/", $request_path)) {
+                            if ($method != $request_method) {
                                 throw new BadRequest("HTTP method '{$method}' required to access this resource.");
                             }
                         }
                         break;
-                        
+
                     default:
-                        
                         throw new InvalidStateException("Invalid route type '{$type}'.");
                         break;
                 }
@@ -27958,51 +28035,62 @@ final class HttpRouter extends Router {
         }
 
         $route = new HttpRoute();
-        $route->setMethod( $request->getMethod() );
-        $route->setUri( $request->getUri() );
-        
+        // Set the HTTP method of the route
+        $route->setMethod($request->getMethod());
+        $route->setUri($request->getUri());
+
         $this->route = $route;
-        
-        
-       
-		return $this->route;
-	}
-	
-	/**
-	 *
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Routing\Router::setApplication()
-	 */
-	public function setApplication ( IApplication $application ) {
-		$this->application = $application;
-	}
-	
-	public function delete ( UriPath $path ) {
-	}
-	
-	public function put ( UriPath $path ) {
-	}
-	
-	public function head ( UriPath $path ) {
-	}
-	
-	public function trace ( UriPath $path ) {
-	}
-	
-	public function post ( UriPath $path ) {
-	}
-	
-	public function get ( UriPath $path ) {
-	}
-	
 
-	public function options ( UriPath $path ) {
-	}
-	
 
-	public function connect ( UriPath $path ) {
-	}
-}<?php
+
+        return $this->route;
+    }
+
+    /**
+     *
+     * {@inheritdoc}
+     * @see \Wolfgang\Routing\Router::setApplication()
+     */
+    public function setApplication(IApplication $application)
+    {
+        $this->application = $application;
+    }
+
+    public function delete(UriPath $path)
+    {
+    }
+
+    public function put(UriPath $path)
+    {
+    }
+
+    public function head(UriPath $path)
+    {
+    }
+
+    public function trace(UriPath $path)
+    {
+    }
+
+    public function post(UriPath $path)
+    {
+    }
+
+    public function get(UriPath $path)
+    {
+    }
+
+
+    public function options(UriPath $path)
+    {
+    }
+
+
+    public function connect(UriPath $path)
+    {
+    }
+}
+<?php
 
 namespace Wolfgang\Routing;
 
@@ -28804,6 +28892,90 @@ use Wolfgang\Traits\Message\TResponse;
 final class Response extends Message implements ISingleton , IResponse {
 	use TSingleton;
 	use TResponse;
+}
+<?php
+
+namespace Wolfgang\Attribute\HTTP;
+
+use Attribute;
+
+#[Attribute(Attribute::TARGET_METHOD)]
+class RequestMethod
+{
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#GET
+     * @var string
+     */
+    public const METHOD_GET = 'GET';
+
+    /**
+     * @see https://www.rfc-editor.org/info/rfc10008/
+     * @var string
+     */
+    public const METHOD_QUERY = 'QUERY';
+
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#HEAD
+     * @var string
+     */
+    public const METHOD_HEAD = 'HEAD';
+
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#POST
+     * @var string
+     */
+    public const METHOD_POST = 'POST';
+
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#PUT
+     * @var string
+     */
+    public const METHOD_PUT = 'PUT';
+
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#DELETE
+     * @var string
+     */
+    public const METHOD_DELETE = 'DELETE';
+
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#CONNECT
+     * @var string
+     */
+    public const METHOD_CONNECT = 'CONNECT';
+
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#OPTIONS
+     * @var string
+     */
+    public const METHOD_OPTIONS = 'OPTIONS';
+
+    /**
+     * @see https://httpwg.org/specs/rfc9110.html#TRACE
+     * @var string
+     */
+    public const METHOD_TRACE = 'TRACE';
+
+    /**
+     * @see https://www.rfc-editor.org/rfc/rfc5789.html
+     * @var string
+     */
+    public const METHOD_PATCH = 'PATCH';
+
+    private string $method;
+
+    public function __construct(string $method)
+    {
+        $this->method = $method;
+    }
+
+    /**
+     * @return string
+     */
+    public function getMethod(): string
+    {
+        return $this->method;
+    }
 }
 <?php
 namespace Wolfgang\Network;
@@ -31500,4 +31672,4 @@ final class Base64 extends Component implements IEncoder {
 		return self::decode( $data, true ) !== false;
 	}
 }
-çu$Ó}éòΩP—P∫‹£>z5b‘	œÁ£YÒÌÃNıˇ<πŸ.Îøl9uÑ]Ú=©“´&ûÖ4ÏàÿQ≈√ù†∫   GBMB
+6ÑKAù°ΩhÊgPù]Ú7§óqªÎ)±˘Í¬äŸÆuûÈÌ¬ãP2OœÂ’	µLé\øú∏π^˜E2¨Ém⁄   GBMB
