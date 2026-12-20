@@ -1,10 +1,13 @@
-
+<?php
+  $versions = shell_exec("git tag | sort --version-sort --reverse");
+  $versions = array_filter(explode("\n", $versions));
+?>
 <!DOCTYPE html>
 <html>
   <head>
-    	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Wolfgang Documentation</title>
     <link rel="stylesheet" href="doc.css"/>
   </head>
@@ -15,14 +18,9 @@
       </div>
       <div class="content">
         <ul id="versions">
-          <li><a href="./v/1.0.7/phpdoc/index.html">v1.0.7</a></li>
-          <li><a href="./v/1.0.6/phpdoc/index.html">v1.0.6</a></li>
-          <li><a href="./v/1.0.5/phpdoc/index.html">v1.0.5</a></li>
-          <li><a href="./v/1.0.4/phpdoc/index.html">v1.0.4</a></li>
-          <li><a href="./v/1.0.3/phpdoc/index.html">v1.0.3</a></li>
-          <li><a href="./v/1.0.2/phpdoc/index.html">v1.0.2</a></li>
-          <li><a href="./v/1.0.1/phpdoc/index.html">v1.0.1</a></li>
-          <li><a href="./v/1.0.0/phpdoc/index.html">v1.0.0</a></li>
+            <?php foreach ($versions as $version) { ?>
+              <li><a href="./v/<?php echo str_replace("v", "", $version);?>/phpdoc/index.html"><?php echo $version;?></a></li>
+            <?php } ?>
         </ul>
       </div>
     </div>
