@@ -2,6 +2,9 @@
 
 namespace Wolfgang\Dispatching;
 
+use ReflectionClass;
+use ReflectionMethod;
+use Wolfgang\Exceptions\Message\HTTP\BadRequest;
 use Wolfgang\Interfaces\IMarshallable;
 use Wolfgang\Interfaces\Application\IApplication;
 use Wolfgang\Interfaces\ISingleton;
@@ -18,113 +21,125 @@ use Wolfgang\Traits\TSingleton;
 use Wolfgang\Interfaces\IGraph;
 use Wolfgang\Exceptions\Exception;
 use Wolfgang\Interfaces\Message\IRequest;
+use Wolfgang\Attribute\HTTP\RequestMethod;
+
 /**
  *
  * @author Ramone Burrell <ramone@ramoneburrell.com>
  * @since Version 1.0.0
  */
-final class Dispatcher extends Component implements IDispatcher , ISingleton {
-	use TSingleton;
+final class Dispatcher extends Component implements IDispatcher, ISingleton
+{
+    use TSingleton;
 
-	/**
-	 *
-	 * @var IApplication
-	 */
-	private $application;
+    /**
+     *
+     * @var IApplication
+     */
+    private $application;
 
-	/**
-	 */
-	public function __construct ( ) {
-		parent::__construct();
-	}
+    /**
+     * {@inheritdoc}
+     * @see \Wolfgang\Interfaces\Dispatching\IDispatcher::dispatch()
+     */
+    public function dispatch(IRequest $request, IRoute $route): void
+    {
+        $controller = $route->getController();
+        $controller->getAuthenticator()->authenticate($request, $route);
 
-	/**
-	 * {@inheritdoc}
-	 * @see \Wolfgang\Interfaces\Dispatching\IDispatcher::dispatch()
-	 */
-	public function dispatch ( IRequest $request, IRoute $route ): void {
-		$route->getController()->getAuthenticator()->authenticate( $request, $route );
-		
-		if ( $route->methodExists() ) {
-			$context = $this->getApplication()->getContext();
+        if ($route->methodExists()) {
+            $action = $route->getAction();
+            $reflecton_method = new ReflectionMethod($controller, $action);
+            $method_attributes = $reflecton_method->getAttributes('Wolfgang\Attribute\HTTP\RequestMethod');
 
-			$result = $route->getController()->{$route->getAction()}();
+            foreach ($method_attributes as $method_attribute) {
+                $attribute_instance = $method_attribute->newInstance();
 
-			if( $context->isCli() ) {
-				$this->handleCliResult($request, $result);
-			} else {
-				$this->handleHttpResult($request, $result);
-			}
-		}
-	}
+                if ($attribute_instance->getMethod() != $route->getMethod()) {
+                    throw new BadRequest();
+                }
 
-	private function handleHttpResult( $request, mixed $result ){
-		if ( $result ) {
+                break;
+            }
 
-			if ( is_object( $result ) ) {
+            $context = $this->getApplication()->getContext();
+            $result = $route->getController()->{$action}();
 
-				if ( ($result instanceof IMarshallable) ) {
-					if ( ($result instanceof IModel) ) {
-						$result = DataTableMarshaller::recursiveMarshall( $result );
-					} else if ( ($result instanceof IModelList) ) {
-						if ( $request->getHeader( 'HTTP-X-REQUESTED-WITH-DATATABLE' ) ) {
-							$result = DataTableMarshaller::getInstance()->marshall( $result );
-						} else if($request->getHeader( 'Http-X-Requested-For-AutoComplete' )) {
-							$result = AutoCompleteMarshaller::getInstance()->marshall( $result );
-						} else {
-							$result = $result->marshall();
-						}
-					} else if ( ($result instanceof IGraph) ) {
-						$result = $result->marshall();
-					} else {
-						throw new Exception( "Could not interpret dispatch response" );
-					}
-				} else if ( ($result instanceof \JsonSerializable) ) {
-					$result = JSON::encode( $result );
-				} else {
-					throw new IllegalStateException( "Object returned but it does not implement Wolfgang\Interfaces\IMarshallable nor \JsonSerializable" );
-				}
-			} else if ( is_array( $result ) ) {
-				$result = DataTableMarshaller::recursiveMarshall( $result );
-			}
+            if ($context->isCli()) {
+                $this->handleCliResult($request, $result);
+            } else {
+                $this->handleHttpResult($request, $result);
+            }
+        }
+    }
 
-			$this->getApplication()->getResponse()->setData( $result );
-		}
-	}
+    private function handleHttpResult($request, mixed $result)
+    {
+        if ($result) {
+            if (is_object($result)) {
+                if (($result instanceof IMarshallable)) {
+                    if (($result instanceof IModel)) {
+                        $result = DataTableMarshaller::recursiveMarshall($result);
+                    } elseif (($result instanceof IModelList)) {
+                        if ($request->getHeader('HTTP-X-REQUESTED-WITH-DATATABLE')) {
+                            $result = DataTableMarshaller::getInstance()->marshall($result);
+                        } elseif ($request->getHeader('Http-X-Requested-For-AutoComplete')) {
+                            $result = AutoCompleteMarshaller::getInstance()->marshall($result);
+                        } else {
+                            $result = $result->marshall();
+                        }
+                    } elseif (($result instanceof IGraph)) {
+                        $result = $result->marshall();
+                    } else {
+                        throw new Exception("Could not interpret dispatch response");
+                    }
+                } elseif (($result instanceof \JsonSerializable)) {
+                    $result = JSON::encode($result);
+                } else {
+                    throw new IllegalStateException("Object returned but it does not implement Wolfgang\Interfaces\IMarshallable nor \JsonSerializable");
+                }
+            } elseif (is_array($result)) {
+                $result = DataTableMarshaller::recursiveMarshall($result);
+            }
 
-	private function handleCliResult( $request, mixed $result ){
-		if ( $result ) {
+            $this->getApplication()->getResponse()->setData($result);
+        }
+    }
 
-			if( is_object($result) ) {
-				if( !($result instanceof ICliMarshallable)){
-					throw new IllegalStateException( "Object returned but it does not implement Wolfgang\Interfaces\ICliMarshallable" );
-				}
+    private function handleCliResult($request, mixed $result)
+    {
+        if ($result) {
+            if (is_object($result)) {
+                if (!($result instanceof ICliMarshallable)) {
+                    throw new IllegalStateException("Object returned but it does not implement Wolfgang\Interfaces\ICliMarshallable");
+                }
 
-				if ( ($result instanceof IModel) ) {
-					throw new Exception("Not implemented");
-				} else if ( ($result instanceof IModelList) ) {
-					$result->climarshall();
-				}
+                if (($result instanceof IModel)) {
+                    throw new Exception("Not implemented");
+                } elseif (($result instanceof IModelList)) {
+                    $result->climarshall();
+                }
+            } elseif (is_array($result)) {
+                throw new Exception("Not implemented");
+            }
+        }
+    }
 
-			} else if ( is_array( $result ) ) {
-				throw new Exception("Not implemented");
-			}
-		}
-	}
+    /**
+     *
+     * @param IApplication $application
+     */
+    public function setApplication(IApplication $application)
+    {
+        $this->application = $application;
+    }
 
-	/**
-	 *
-	 * @param IApplication $application
-	 */
-	public function setApplication ( IApplication $application ) {
-		$this->application = $application;
-	}
-
-	/**
-	 *
-	 * @return IApplication
-	 */
-	public function getApplication ( ): IApplication {
-		return $this->application;
-	}
+    /**
+     *
+     * @return IApplication
+     */
+    public function getApplication(): IApplication
+    {
+        return $this->application;
+    }
 }
