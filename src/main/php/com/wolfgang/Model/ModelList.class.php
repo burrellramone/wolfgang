@@ -315,15 +315,15 @@ abstract class ModelList extends Component implements \Iterator , \Countable , I
 				}
 
 				if ( empty( $value ) ) {
-					$value = @$object->label;
+					$value = __(@$object->label);
 				}
 
 				if ( empty( $value ) ) {
-					$value = @$object->title;
+					$value = __(@$object->title);
 				}
 
 				if ( empty( $value ) ) {
-					$value = $object->name;
+					$value = __($object->name);
 				}
 
 				if ( empty( $value ) ) {
@@ -332,12 +332,12 @@ abstract class ModelList extends Component implements \Iterator , \Countable , I
 
 				if ( empty( $value ) ) {
 					if ( method_exists( $object, 'getLabel' ) ) {
-						$value = $object->getLabel();
+						$value = __($object->getLabel());
 					}
 				}
 
 				if ( ! $value ) {
-					$value = 'Undetermined';
+					$value = __('Undetermined');
 				}
 
 				$this->select_options[ $object->getId() ] = $value;
