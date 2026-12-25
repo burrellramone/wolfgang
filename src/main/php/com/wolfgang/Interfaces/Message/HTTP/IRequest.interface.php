@@ -39,6 +39,12 @@ interface IRequest extends IMessage , IComponentRequest {
 	 *
 	 * @var string
 	 */
+	const METHOD_PATCH = 'PATCH';
+
+	/**
+	 *
+	 * @var string
+	 */
 	const METHOD_DELETE = 'DELETE';
 
 	/**
