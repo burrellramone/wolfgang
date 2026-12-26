@@ -86,6 +86,7 @@ final class I18N extends BaseComponent
 
         //General translation for for all sites
         $file = I18N_DIRECTORY . "{$language}.php";
+        $translations = [];
 
         if (file_exists($file)) {
             $translations = include($file);
