@@ -55,7 +55,7 @@ final class ResultSet extends DatabaseResultSet implements IMySQLResultSet {
 	/**
 	 *
 	 * {@inheritdoc}
-	 *
+	 * @see https://www.php.net/manual/en/mysqli-result.fetch-fields.php
 	 * @see \Wolfgang\Interfaces\Database\IResultSet::getColumns()
 	 */
 	public function getColumns ( ): array {

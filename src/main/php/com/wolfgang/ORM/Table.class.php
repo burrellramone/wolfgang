@@ -20,6 +20,7 @@ use Wolfgang\Interfaces\ORM\ISchema as IDatabaseSchema;
 use Wolfgang\SQL\Statement\Statement as SQLStatement;
 use Wolfgang\SQL\Statement\DML\SelectStatement;
 use Wolfgang\Proxy\ORM\Table as TableProxy;
+use Wolfgang\Database\MySQL\ResultSet as MySQLIResultSet;
 
 /**
  *
@@ -162,6 +163,9 @@ class Table extends Component implements ITable
         $select_statement = new SelectStatement(new TableProxy($schema, $this->getName()));
         $select_statement->addSelectColumn("*");
 
+        /**
+         * @var MySQLIResultSet
+         */
         $result = $connection->exec($select_statement);
 
         foreach ($result->getColumns() as $column) {
@@ -172,7 +176,7 @@ class Table extends Component implements ITable
 				is_nullable, data_type,
 				character_maximum_length as character_max_limit
 
-				FROM information_schema.Columns
+				FROM information_schema.columns
 				WHERE
 					table_schema = '{$schema_name}'
 				AND table_name = '{$this->getName()}'
