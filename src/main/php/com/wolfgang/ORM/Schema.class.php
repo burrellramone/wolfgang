@@ -347,9 +347,9 @@ final class Schema extends Component implements IDatabaseSchema
             }
 
             if ($encrypted && $model->isEncryptedColumn($column) && $column->isEncrypted()) {
-                $statement->bind($column_name, $value, true);
+                $statement->bind($column, $value, true);
             } else {
-                $statement->bind($column_name, $value);
+                $statement->bind($column, $value);
             }
 
             if (($model instanceof IUnduplicable)) {

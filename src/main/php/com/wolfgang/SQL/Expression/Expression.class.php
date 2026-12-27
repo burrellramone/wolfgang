@@ -19,6 +19,7 @@ use Wolfgang\Interfaces\SQL\Clause\IFromClause;
 use Wolfgang\Interfaces\SQL\Clause\ISelectClause;
 use Wolfgang\Exceptions\Exception as ComponentException;
 use Wolfgang\Exceptions\InvalidStateException;
+use Wolfgang\Interfaces\ORM\IColumn;
 use Wolfgang\StringObject;
 
 /**
@@ -109,10 +110,12 @@ abstract class Expression extends SQLComponent implements IExpression
 
     /**
      *
+     * @param IClause $clause
      * @param string|int|array|double|DateTime $expression
+     * @param ?IColumn $column
      * @return IExpression
      */
-    public static function create(IClause $clause, $expression): IExpression
+    public static function create(IClause $clause, $expression, ?IColumn $column = null): IExpression
     {
         if (is_int($expression) || is_float($expression) || is_float($expression)) {
             return new NumericExpression($clause, $expression);
@@ -200,11 +203,15 @@ abstract class Expression extends SQLComponent implements IExpression
                     }
                 }
             } elseif (($clause instanceof IInsertClause) || ($clause instanceof IUpdateClause)) {
-                if (! $clause->getTableReference()->isColumn($expression)) {
-                    if (strlen($expression) == 0 || strlen($expression) == 1) {
-                        return new CharacterExpression($clause, $expression);
+                if (!$clause->getTableReference()->isColumn($expression)) {
+                    if ($column && $column->isBitType()) {
+                        return new BitExpression($clause, $expression);
                     } else {
-                        return new StringExpression($clause, $expression);
+                        if (strlen($expression) == 0 || strlen($expression) == 1) {
+                            return new CharacterExpression($clause, $expression);
+                        } else {
+                            return new StringExpression($clause, $expression);
+                        }
                     }
                 }
             } // else {
