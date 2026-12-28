@@ -22,7 +22,7 @@
 		"abraham/twitteroauth" : "^6.2.0",
 		"smarty/smarty" : "^5.4.3",
 		"tecnickcom/tc-lib-pdf": "^8",
-		"phpmailer/phpmailer" : "~6.0",
+		"phpmailer/phpmailer" : "^7.5.0",
 		"google/recaptcha" : "~1.1",
 		"aws/aws-sdk-php" : "^3.356.3",
 		"paquettg/php-html-parser" : "1.7.0",
