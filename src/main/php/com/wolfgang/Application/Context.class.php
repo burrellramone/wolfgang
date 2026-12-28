@@ -245,7 +245,7 @@ final class Context extends Component implements IContext, ISingleton
                 $domain = $this->getDomain();
 
                 foreach ($this->sites as $site) {
-                    if ($site->isCli()) {
+                    if ($site->isCli() || $site->isCommon()) {
                         continue;
                     }
 

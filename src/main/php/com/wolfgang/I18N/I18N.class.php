@@ -98,6 +98,19 @@ final class I18N extends BaseComponent
 
         //load site specific translations
         if (!empty($site) && !empty($path)) {
+            //Common translations for app kind
+            $commonFile = I18N_DIRECTORY . "common/{$appKind}/{$language}.php";
+
+            if (file_exists($commonFile)) {
+                $commonTranslations = include($commonFile);
+
+                if (!is_array($commonTranslations)) {
+                    throw new InvalidStateException("Translation file '{$commonFile}' does not return an array.");
+                }
+
+                $translations = array_merge($translations, $commonTranslations);
+            }
+
             //@TODO: General translation file for the site
 
 
