@@ -14,6 +14,7 @@ use Wolfgang\Application\Context;
 use Wolfgang\Exceptions\IllegalArgumentException;
 use Wolfgang\Application\Application;
 use Wolfgang\Interfaces\ISingleton;
+use Wolfgang\Config\App as AppConfig;
 
 /**
  *
@@ -80,7 +81,20 @@ final class Smarty extends Templater implements ITemplater
         parent::init();
 
         $this->setSmartyLocations();
-        $this->enableCaching();
+
+        $templater_config = AppConfig::get('templater');
+
+        if (isset($templater_config['caching']) && $templater_config['caching'] != Smartest::CACHING_OFF) {
+            // Turn caching on
+            $this->smarty->caching = 2;
+
+            if (!empty($templater_config['cache_lifetime'])) {
+                $this->smarty->cache_lifetime = $templater_config['cache_lifetime'];
+            } else {
+                // set the cache_lifetime to -1 so that cached files never expire
+                $this->smarty->cache_lifetime = - 1;
+            }
+        }
 
         // native PHP functions used as modifiers need to be registered
         foreach ($this->modifiers as $modifier) {
@@ -222,26 +236,6 @@ final class Smarty extends Templater implements ITemplater
         );
 
         return preg_replace($searches, $replacements, $markup);
-    }
-
-    /**
-     * Enables caching of compiled templates conditionally. If the current environment, as described
-     * by the environment variable APPLICATION_ENV, is 'production' then caching will be enabled
-     * else it will not.
-     *
-     * @return void
-     */
-    private function enableCaching(): void
-    {
-        if (Context::getInstance()->isProduction()) {
-            $this->smarty->caching = 2;
-            // $this->smarty->caching = 2;
-            // set the cache_lifetime -1 so that cached files never expire
-            // $this->smarty->cache_lifetime = - 1;
-        } else {
-            // Disable caching. Templates will always be recompiled
-            $this->smarty->caching = 0;
-        }
     }
 
     /**
