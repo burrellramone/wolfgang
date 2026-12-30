@@ -17,4 +17,4 @@ Once you add myapp.com to your hosts file and you have configured a virtualhost,
 
 
 ------------------------------
-See documentation here https://wolfgang.ramoneburrell.com/.
+See documentation here https://wolfgangphp.org/.
