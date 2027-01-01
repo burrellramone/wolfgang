@@ -28,13 +28,15 @@ if [[ -z "$branch" ]]; then
         exit 1
 fi
 
-# Check if we are on master branch
+# Fetch and prune
+git fetch --prune
 
 # Pull branch
-git pull origin $branch
+git pull  --recurse-submodules
 
 echo -e "$TASK_SEPARATOR"
 
+# Check if we are on master branch
 if [[ "$branch" = "master" || "$branch" = "main" ]]; then
         COMPOSER=$base_dir/composer.json composer install --no-dev
 else
